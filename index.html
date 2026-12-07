@@ -498,8 +498,9 @@
         (notes ? 'Additional details: ' + notes + '\n' : '') +
         'Please let me know your available times.';
       const whatsappUrl = waLink(message);
-      const whatsappWindow = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-      if (!whatsappWindow) window.location.href = whatsappUrl;
+      const whatsappWindow = window.open(whatsappUrl, '_blank');
+      if (whatsappWindow) whatsappWindow.opener = null;
+      else window.location.href = whatsappUrl;
       bookingStatus.textContent = 'Your message is ready in WhatsApp. Press Send to submit your request.';
     });
     document.getElementById('year').textContent = new Date().getFullYear();
