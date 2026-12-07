@@ -3,16 +3,17 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#f8f7f3" />
+  <meta name="theme-color" content="#f6f3ec" />
   <title>Et Et Mobile Salon | Grooming at your door in Ibadan</title>
-  <meta name="description" content="Book haircuts, shaving, colour, scalp care and loc services at your home, office or event in Ibadan. Message Et Et Mobile Salon on WhatsApp." />
+  <meta name="description" content="Haircuts, shaving, colour, scalp care and locs at your home, office or event in Ibadan. Message Et Et Mobile Salon on WhatsApp to book." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Et Et Mobile Salon | Grooming at your door" />
-  <meta property="og:description" content="Personal grooming services at your home, office or event in Ibadan." />
-  <meta property="og:image" content="https://images.pexels.com/photos/34702982/pexels-photo-34702982.jpeg?auto=compress&cs=tinysrgb&h=800&w=640" />
+  <meta property="og:description" content="Haircuts, shaving, colour, scalp care and locs at your home, office or event in Ibadan." />
+  <meta property="og:image" content="https://images.pexels.com/photos/34702982/pexels-photo-34702982.jpeg?auto=compress&cs=tinysrgb&h=630&w=1200" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" /></noscript>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -27,242 +28,188 @@
   <style>
     :root {
       color-scheme: light;
-      --bg: #f8f7f3;
-      --surface: #fff;
-      --surface-soft: #f0f1eb;
-      --ink: #202820;
-      --muted: #626b63;
-      --line: #e2e5dd;
-      --brand: #28523b;
-      --brand-hover: #1d402d;
-      --accent: #bd694d;
-      --serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
-      --sans: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
-      --content: 1180px;
+      --paper: #f6f3ec;
+      --paper-deep: #efebe1;
+      --ink: #1d211c;
+      --muted: #5c625a;
+      --line: #d8d3c6;
+      --green: #2b4a37;
+      --green-dark: #1f3829;
+      --clay: #a85d43;
+      --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --content: 1160px;
       --gutter: clamp(20px, 5vw, 56px);
-      --shadow: 0 16px 40px rgba(29, 48, 34, .08);
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
-    body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
-    img { display: block; max-width: 100%; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    img { display: block; max-width: 100%; height: auto; }
     a { color: inherit; }
     button, input, select { font: inherit; }
-    .container { width: min(100% - 2 * var(--gutter), var(--content)); margin-inline: auto; }
-    .skip-link { position: absolute; z-index: 100; top: -60px; left: 16px; padding: 10px 16px; background: var(--surface); color: var(--ink); }
-    .skip-link:focus { top: 12px; }
-    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    .eyebrow { margin: 0 0 12px; color: var(--brand); font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
     h1, h2, h3, p { margin-top: 0; }
-    h1, h2, h3 { line-height: 1.1; }
-    h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -.01em; }
-    h1 { margin-bottom: 20px; font-size: clamp(50px, 8vw, 88px); letter-spacing: -.02em; }
-    h2 { margin-bottom: 14px; font-size: clamp(40px, 5.5vw, 60px); }
-    h3 { margin-bottom: 9px; font-size: 24px; }
-    .section { padding: clamp(64px, 8vw, 104px) 0; }
-    .section-head { max-width: 670px; margin-bottom: 38px; }
-    .section-head p:last-child { margin-bottom: 0; color: var(--muted); }
-    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 12px 19px; border: 1px solid var(--brand); border-radius: 6px; background: var(--brand); color: white; font-family: var(--sans); font-size: 15.5px; font-weight: 600; text-decoration: none; transition: background .18s ease, transform .18s ease; }
-    .button:hover { background: var(--brand-hover); transform: translateY(-1px); }
-    .button-outline { background: transparent; color: var(--brand); }
-    .button-outline:hover { background: var(--brand); color: white; }
-    .button svg { width: 18px; height: 18px; fill: currentColor; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.08; letter-spacing: -.01em; }
+    h2 { margin-bottom: 14px; font-size: clamp(38px, 5vw, 58px); }
+    h3 { margin-bottom: 8px; font-size: 25px; }
+    .container { width: min(100% - 2 * var(--gutter), var(--content)); margin-inline: auto; }
+    .skip-link { position: absolute; z-index: 100; top: -60px; left: 16px; padding: 10px 16px; background: #fff; color: var(--ink); }
+    .skip-link:focus { top: 12px; }
+    :focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; }
+    .label { margin: 0 0 10px; color: var(--green); font-size: 12.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+    .section { padding: clamp(64px, 8vw, 108px) 0; }
+    .defer { content-visibility: auto; contain-intrinsic-size: auto 700px; }
+    .lead { max-width: 560px; margin-bottom: 40px; color: var(--muted); }
 
-    /* Header and navigation */
-    .site-header { position: sticky; z-index: 30; top: 0; background: rgba(248,247,243,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
-    .header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; flex: none; }
-    .brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--brand); color: white; font: 700 22px var(--serif); }
-    .brand-copy { display: grid; font: 700 21px/1.1 var(--serif); }
-    .brand-copy small { margin-top: 4px; color: var(--muted); font: 500 11.5px/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; }
-    .main-nav { display: flex; align-items: center; gap: clamp(18px, 2.7vw, 34px); }
-    .main-nav a { padding: 8px 0; color: #48534a; font-size: 15px; font-weight: 500; text-decoration: none; }
-    .main-nav a:hover { color: var(--brand); }
-    .header-cta { flex: none; }
-    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--brand); cursor: pointer; font-size: 21px; }
+    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border: 1px solid var(--green); border-radius: 3px; background: var(--green); color: #fff; font-size: 15.5px; font-weight: 600; text-decoration: none; cursor: pointer; transition: background .15s ease, color .15s ease; }
+    .button:hover { background: var(--green-dark); }
+    .button-outline { background: transparent; color: var(--green); }
+    .button-outline:hover { background: var(--green); color: #fff; }
+    .text-link { color: var(--green); font-size: 15.5px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+    .text-link:hover { color: var(--clay); }
+
+    /* Header */
+    .site-header { position: sticky; z-index: 30; top: 0; background: var(--paper); border-bottom: 1px solid var(--line); }
+    .header-inner { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: grid; text-decoration: none; flex: none; font: 600 27px/1 var(--serif); letter-spacing: 0; }
+    .brand small { margin-top: 5px; color: var(--muted); font: 500 11.5px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; }
+    .main-nav { display: flex; align-items: center; gap: clamp(20px, 3vw, 36px); }
+    .main-nav a { padding: 8px 0; color: #3f463f; font-size: 15px; font-weight: 500; text-decoration: none; }
+    .main-nav a:hover { color: var(--clay); }
+    .header-cta { flex: none; min-height: 44px; padding: 10px 18px; }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 3px; background: transparent; color: var(--green); cursor: pointer; font-size: 21px; }
 
     /* Hero */
-    .hero { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; min-height: clamp(640px, 92vh, 900px); padding: clamp(64px, 9vw, 110px) 0; color: #f8f7f3;
-      background:
-        radial-gradient(ellipse 60% 75% at 82% 10%, rgba(86,148,108,.55) 0%, rgba(86,148,108,0) 70%),
-        radial-gradient(ellipse 55% 60% at 6% 105%, rgba(213,160,108,.16) 0%, rgba(213,160,108,0) 70%),
-        linear-gradient(165deg, #1b3a2a 0%, #112419 55%, #0b1812 100%); }
+    .hero { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; min-height: clamp(560px, 82vh, 780px); padding: clamp(56px, 8vw, 96px) 0; background: var(--paper-deep); border-bottom: 1px solid var(--line); }
     .hero .container { position: relative; z-index: 2; }
-    .hero-grid { display: block; }
-    .hero-copy { max-width: 620px; }
-    .hero .eyebrow { color: #dcc08f; }
-    .hero-copy h1 { margin-bottom: 24px; font-size: clamp(46px, 7vw, 92px); line-height: 1.02; letter-spacing: -.02em; color: #f8f7f3; }
-    .hero-copy h1 .accent { color: #e7c98e; font-style: italic; font-weight: 500; }
-    .hero-copy > p:not(.eyebrow) { max-width: 500px; margin-bottom: 30px; color: #cddcd0; font-size: 18px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-copy > p.hero-caption { max-width: none; margin: 22px 0 0; color: #9fb5a5; font-size: 14px; }
-    .hero .button { background: #f1dfba; border-color: #f1dfba; color: #14271c; }
-    .hero .button:hover { background: #fbeccc; }
-    .hero .button-outline { background: transparent; color: #f8f7f3; border-color: rgba(248,247,243,.45); }
-    .hero .button-outline:hover { background: rgba(248,247,243,.12); color: #fff; }
-
-    /* Hero artwork: flowing hair canvas */
-    .hero-art { position: absolute; z-index: 0; top: 0; right: 0; bottom: 0; width: 66%; pointer-events: none;
-      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 30%); mask-image: linear-gradient(90deg, transparent 0, #000 30%); }
-    .hero-art canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; animation: fadeIn 1.4s ease .1s forwards; }
-    .hero-badge { position: absolute; z-index: 3; right: clamp(20px, 5vw, 56px); bottom: 44px; max-width: 235px; padding: 15px 18px; border: 1px solid rgba(255,255,255,.2); border-radius: 12px; background: rgba(248,247,243,.09); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); color: #dbe6dd; font-size: 14px; line-height: 1.5; opacity: 0; animation: rise .9s cubic-bezier(.2,.8,.2,1) 1.9s forwards; }
-    .hero-badge strong { display: block; margin-bottom: 2px; color: #f8f7f3; font-size: 16px; }
-
-    @media (min-width: 901px) { .hero-copy h1 .line > span { white-space: nowrap; } }
-
-    /* Hero reveal */
+    .hero-copy { max-width: 600px; }
+    .hero h1 { margin-bottom: 24px; font-size: clamp(52px, 8vw, 104px); line-height: 1; letter-spacing: -.02em; }
+    .hero h1 .accent { color: var(--clay); font-style: italic; font-weight: 500; }
+    .hero-copy > p { max-width: 460px; color: var(--muted); font-size: 18px; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 28px; }
+    .hero-actions .button { min-height: 52px; padding-inline: 26px; }
+    .hero-art { position: absolute; z-index: 0; top: 0; right: 0; bottom: 0; width: 58%; pointer-events: none;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 38%); mask-image: linear-gradient(90deg, transparent 0, #000 38%); }
+    .hero-art canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; animation: fadeIn 1.2s ease .1s forwards; }
     .line { display: block; overflow: hidden; padding: .04em 0 .14em; margin-bottom: -.1em; }
-    .line > span { display: block; transform: translateY(112%); animation: lineUp 1.15s cubic-bezier(.2,.8,.2,1) forwards; animation-delay: var(--d, .3s); }
-    .rise { opacity: 0; transform: translateY(18px); animation: rise .9s cubic-bezier(.2,.8,.2,1) forwards; animation-delay: var(--d, .2s); }
+    .line > span { display: block; transform: translateY(112%); animation: lineUp 1.1s cubic-bezier(.2,.8,.2,1) forwards; animation-delay: var(--d, .3s); }
+    .rise { opacity: 0; transform: translateY(16px); animation: rise .8s cubic-bezier(.2,.8,.2,1) forwards; animation-delay: var(--d, .2s); }
     @keyframes lineUp { to { transform: none; } }
     @keyframes rise { to { opacity: 1; transform: none; } }
     @keyframes fadeIn { to { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) {
-      .line > span, .rise, .hero-art canvas, .hero-badge { animation: none !important; transform: none !important; opacity: 1 !important; }
-    }
-    .benefits { background: var(--brand); color: white; }
-    .benefit-row { display: grid; grid-template-columns: repeat(3, 1fr); }
-    .benefit { display: flex; align-items: center; gap: 13px; padding: 20px clamp(14px, 3vw, 32px); }
-    .benefit + .benefit { border-left: 1px solid rgba(255,255,255,.2); }
-    .benefit-icon { width: 38px; height: 38px; flex: none; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.45); border-radius: 50%; font-size: 17px; }
-    .benefit strong { display: block; font-size: 15px; }
-    .benefit span:last-child { color: #dce7dc; font-size: 14px; }
 
-    /* Services */
-    .services { background: var(--surface); }
-    .service-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
-    .service-card { grid-column: span 2; display: flex; flex-direction: column; padding: 28px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
-    .service-card.wide { grid-column: span 3; }
-    .service-card:hover { transform: translateY(-3px); border-color: #b6c8b7; box-shadow: var(--shadow); }
-    .service-card h3 { margin-bottom: 16px; font: 600 25px/1.15 var(--serif); letter-spacing: -.005em; }
-    .service-list { display: grid; gap: 14px; margin: 0 0 24px; padding: 0; list-style: none; }
-    .service-list li { color: var(--ink); font-size: 17px; font-weight: 500; line-height: 1.4; }
-    .service-list li small { display: block; margin-top: 2px; color: var(--muted); font-size: 15px; font-weight: 400; line-height: 1.5; }
-    .service-card .button { margin-top: auto; width: 100%; }
-    .callout-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 22px; }
-    .callout { padding: 26px 28px; border-radius: 10px; background: var(--brand); color: white; }
-    .badge { display: inline-block; margin-bottom: 12px; padding: 5px 12px; border: 1px solid rgba(255,255,255,.4); border-radius: 999px; background: rgba(255,255,255,.12); color: white; font: 700 12.5px/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; }
-    .callout h3 { margin-bottom: 8px; font: 600 26px/1.15 var(--serif); }
-    .callout p { margin: 0; color: #e4ede5; font-size: 16.5px; }
-    .service-extra { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 22px; padding: 22px 24px; border-radius: 10px; background: var(--surface-soft); }
-    .service-extra strong { display: block; margin-bottom: 3px; font-size: 16px; font-weight: 600; }
-    .service-extra p { margin: 0; color: var(--muted); font-size: 15px; }
-    .services-cta { margin-top: 22px; padding: 40px 24px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-soft); text-align: center; }
-    .services-cta h3 { margin-bottom: 8px; font: 600 clamp(30px, 4.5vw, 40px)/1.1 var(--serif); }
-    .services-cta p { max-width: 460px; margin: 0 auto 22px; color: var(--muted); }
-    .services-cta .button { min-height: 54px; padding-inline: 30px; font-size: 16px; }
+    .facts { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); }
+    .facts li { padding: 18px 0; font-size: 15px; font-weight: 500; color: #3f463f; }
+    .facts li + li { padding-left: clamp(16px, 3vw, 36px); border-left: 1px solid var(--line); }
+
+    /* Services as a menu */
+    .menu { border-top: 1px solid var(--ink); }
+    .menu-row { display: grid; grid-template-columns: 1fr 1.5fr 160px; gap: 12px clamp(24px, 4vw, 56px); align-items: start; padding: 30px 0; border-bottom: 1px solid var(--line); }
+    .menu-row h3 { margin: 0; font-size: 26px; }
+    .menu-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
+    .menu-list li { font-size: 17px; font-weight: 500; line-height: 1.4; }
+    .menu-list small { display: block; margin-top: 2px; color: var(--muted); font-size: 15px; font-weight: 400; line-height: 1.5; }
+    .menu-row .button { width: 160px; }
+    .notes { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 64px); margin-top: 44px; }
+    .note { padding-top: 18px; border-top: 2px solid var(--green); }
+    .note h3 { font-size: 28px; }
+    .note p:last-child { margin: 0; color: var(--muted); }
+    .services-cta { display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; margin-top: 56px; padding: 32px 0 0; border-top: 1px solid var(--line); }
+    .services-cta h3 { margin: 0 0 4px; font-size: clamp(30px, 4vw, 40px); }
+    .services-cta p { margin: 0; color: var(--muted); }
+    .services-cta .button { flex: none; min-height: 54px; padding-inline: 32px; font-size: 16px; }
 
     /* Booking */
-    .booking { background: var(--surface-soft); }
-    .booking-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(35px, 7vw, 90px); align-items: start; }
-    .booking-info { position: sticky; top: 110px; }
-    .booking-info > p:not(.eyebrow) { max-width: 420px; color: var(--muted); font-size: 16.5px; }
-    .booking-steps { display: grid; gap: 17px; margin: 28px 0 0; padding: 0; list-style: none; counter-reset: step; }
-    .booking-steps li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; }
-    .booking-steps li::before { counter-increment: step; content: '0' counter(step); color: var(--accent); font-size: 14px; font-weight: 700; }
-    .booking-steps strong { display: block; font-size: 16px; font-weight: 600; }
-    .booking-steps span { color: var(--muted); font-size: 15px; }
-    .booking-form { padding: clamp(22px, 4vw, 38px); border: 1px solid var(--line); border-radius: 9px; background: var(--surface); box-shadow: 0 8px 30px rgba(29,48,34,.04); }
-    .booking-form h3 { margin-bottom: 5px; font: 600 30px/1.1 var(--serif); }
-    .form-intro { margin-bottom: 24px; color: var(--muted); font-size: 15px; }
-    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
+    .booking { background: var(--paper-deep); border-block: 1px solid var(--line); }
+    .booking-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(36px, 7vw, 96px); align-items: start; }
+    .booking-info { position: sticky; top: 104px; }
+    .booking-info > p { max-width: 400px; color: var(--muted); }
+    .booking-info ol { margin: 24px 0 0; padding-left: 22px; color: var(--ink); }
+    .booking-info li { margin-bottom: 10px; padding-left: 4px; }
+    .booking-info li::marker { color: var(--clay); font-weight: 600; }
+    .booking-form { padding: clamp(22px, 4vw, 38px); border: 1px solid var(--line); border-radius: 3px; background: var(--paper); }
+    .booking-form h3 { margin-bottom: 4px; font-size: 30px; }
+    .form-intro { margin-bottom: 22px; color: var(--muted); font-size: 15px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .field { display: grid; gap: 6px; }
-    .field-full { grid-column: 1 / -1; }
     .field label { font-size: 14px; font-weight: 600; }
-    .field input, .field select { width: 100%; min-height: 47px; padding: 10px 12px; border: 1px solid #cfd5cc; border-radius: 5px; background: white; color: var(--ink); font-size: 16px; }
-    .field input::placeholder { color: #8a928b; }
-    .field input:focus, .field select:focus { outline: 2px solid var(--brand); outline-offset: 1px; }
-    .booking-form button { width: 100%; margin-top: 21px; cursor: pointer; }
-    .privacy-note { margin: 11px 0 0; color: var(--muted); font-size: 13.5px; text-align: center; }
+    .field input, .field select { width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid #c4bfb1; border-radius: 3px; background: #fff; color: var(--ink); font-size: 16px; }
+    .field input::placeholder { color: #8b8f86; }
+    .field input:focus, .field select:focus { outline: 2px solid var(--green); outline-offset: 1px; }
+    .booking-form button { width: 100%; margin-top: 20px; }
+    .privacy-note { margin: 12px 0 0; color: var(--muted); font-size: 13.5px; text-align: center; }
 
     /* Products */
-    .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .product-card { overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
-    .product-card img { width: 100%; aspect-ratio: 1.25 / 1; object-fit: cover; background: var(--surface-soft); }
-    .product-content { padding: 17px; }
-    .product-title { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-    .product-title h3 { margin: 0; font: 600 24px/1.15 var(--serif); }
-    .product-price { flex: none; color: var(--brand); font-size: 15px; font-weight: 600; }
-    .product-content p { min-height: 48px; margin: 8px 0 13px; color: var(--muted); font-size: 15px; }
-    .product-content a { color: var(--brand); font-size: 15px; font-weight: 600; text-decoration: none; }
-    .product-content a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    .product-note { margin: 17px 0 0; color: var(--muted); font-size: 14px; }
+    .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 24px; }
+    .product img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; border-radius: 3px; background: var(--paper-deep); }
+    .product-title { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 14px 0 4px; }
+    .product-title h3 { margin: 0; font-size: 25px; }
+    .product-price { flex: none; font-size: 15px; font-weight: 600; }
+    .product p { margin: 0 0 8px; color: var(--muted); font-size: 15px; }
+    .product-note { margin: 32px 0 0; color: var(--muted); font-size: 14px; }
 
-    /* About and footer */
-    .about { background: var(--surface); }
-    .about-grid { display: grid; grid-template-columns: .95fr 1.05fr; align-items: center; gap: clamp(38px, 8vw, 96px); }
-    .about-photo img { width: 100%; aspect-ratio: 1 / 1.05; object-fit: cover; border-radius: 9px; }
-    .about-copy p:not(.eyebrow) { max-width: 520px; color: var(--muted); font-size: 17px; }
-    .about-copy strong { color: var(--ink); }
-    .about-link { display: inline-flex; margin-top: 7px; color: var(--brand); font-size: 15px; font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-    .closing { padding: 55px 0; background: #e8eee6; text-align: center; }
-    .closing h2 { max-width: 710px; margin: 0 auto 13px; font-size: clamp(38px, 5.5vw, 56px); }
-    .closing p:not(.eyebrow) { margin: 0 auto 22px; color: var(--muted); font-size: 17px; }
-    .footer { padding: 52px 0 18px; background: #202a24; color: white; }
-    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 38px; padding-bottom: 38px; }
-    .footer-brand { margin-bottom: 9px; font: 700 30px var(--serif); }
-    .footer-grid p, .footer-grid a { color: #d0d7cf; font-size: 15px; }
-    .footer-grid p { max-width: 330px; }
-    .footer-grid h3 { margin-bottom: 12px; color: #d4a08b; font: 700 12.5px var(--sans); letter-spacing: .08em; text-transform: uppercase; }
-    .footer-grid ul { display: grid; gap: 7px; margin: 0; padding: 0; list-style: none; }
+    /* About, closing, footer */
+    .about { background: var(--paper-deep); border-top: 1px solid var(--line); }
+    .about-grid { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(36px, 8vw, 110px); align-items: end; }
+    .about-photo img { width: 100%; aspect-ratio: 1 / 1.1; object-fit: cover; border-radius: 3px; }
+    .about-copy p { max-width: 520px; color: var(--muted); }
+    .about-copy strong { color: var(--ink); font-weight: 600; }
+    .closing { padding: clamp(56px, 7vw, 88px) 0; text-align: center; }
+    .closing h2 { margin-bottom: 10px; font-size: clamp(40px, 6vw, 66px); }
+    .closing p { margin: 0 auto 24px; color: var(--muted); }
+    .footer { padding: 52px 0 20px; background: #1c2a21; color: #fff; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 38px; padding-bottom: 36px; }
+    .footer-brand { margin-bottom: 8px; font: 600 30px/1.1 var(--serif); }
+    .footer-grid p, .footer-grid a { color: #cfd6cf; font-size: 15px; }
+    .footer-grid p { max-width: 330px; margin: 0; }
+    .footer-grid h3 { margin-bottom: 12px; color: #d9ad94; font: 600 12.5px var(--sans); letter-spacing: .08em; text-transform: uppercase; }
+    .footer-grid ul { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
     .footer-grid a { text-decoration: none; }
-    .footer-grid a:hover { color: white; text-decoration: underline; }
-    .copyright { display: flex; justify-content: space-between; gap: 15px; padding-top: 16px; border-top: 1px solid #ffffff25; color: #b9c2b9; font-size: 13px; }
-    .whatsapp-float { position: fixed; z-index: 25; right: 20px; bottom: 20px; width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%; background: #25d366; color: #123722; box-shadow: 0 5px 18px #0003; font-size: 24px; text-decoration: none; }
-    .whatsapp-float:hover { transform: translateY(-2px); }
+    .footer-grid a:hover { color: #fff; text-decoration: underline; }
+    .copyright { display: flex; justify-content: space-between; gap: 15px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.15); color: #aab4aa; font-size: 13px; }
+    .wa-float { position: fixed; z-index: 25; right: 18px; bottom: 18px; width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%; background: #25d366; color: #0c3320; box-shadow: 0 2px 10px rgba(0,0,0,.22); }
+    .wa-float svg { width: 28px; height: 28px; fill: currentColor; }
 
     @media (max-width: 900px) {
-      .main-nav { gap: 15px; }
-      .main-nav a { font-size: 14px; }
-      .hero { flex-direction: column; align-items: stretch; min-height: 0; padding: 0 0 56px; }
-      .hero-art { order: -1; position: relative; top: auto; right: auto; bottom: auto; width: 100%; height: 330px; margin: 0 0 -40px;
+      .hero { flex-direction: column; align-items: stretch; min-height: 0; padding: 0 0 48px; }
+      .hero-art { order: -1; position: relative; top: auto; right: auto; bottom: auto; width: 100%; height: 300px; margin: 0 0 -28px;
         -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%); mask-image: linear-gradient(180deg, #000 55%, transparent 100%); }
-      .hero-badge { right: 20px; bottom: 70px; }
-      .service-grid { grid-template-columns: repeat(2, 1fr); }
-      .service-card, .service-card.wide { grid-column: auto; }
-      .service-card.wide:last-child { grid-column: 1 / -1; }
-      .booking-layout { grid-template-columns: .75fr 1.25fr; gap: 35px; }
-    }
-    @media (max-width: 700px) {
-      html { scroll-padding-top: 72px; }
-      .header-inner { min-height: 68px; }
-      .header-cta { display: none; }
-      .menu-toggle { display: grid; place-items: center; }
-      .main-nav { position: absolute; top: 100%; right: 0; left: 0; display: none; padding: 8px var(--gutter) 18px; border-bottom: 1px solid var(--line); background: var(--bg); }
-      .main-nav.is-open { display: grid; gap: 0; }
-      .main-nav a { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
-      .hero-copy > p:not(.eyebrow) { font-size: 17px; }
-      .hero-copy > p.hero-caption { font-size: 14px; }
-      .hero-art { height: 300px; }
-      .hero-badge { display: none; }
-      .benefit-row { grid-template-columns: 1fr; padding-block: 4px; }
-      .benefit { padding: 12px 0; }
-      .benefit + .benefit { border-top: 1px solid rgba(255,255,255,.2); border-left: 0; }
+      .menu-row { grid-template-columns: 1fr 1.4fr; }
+      .menu-row .button { grid-column: 1 / -1; justify-self: start; }
       .booking-layout { grid-template-columns: 1fr; }
       .booking-info { position: static; }
       .product-grid { grid-template-columns: repeat(2, 1fr); }
-      .service-grid, .callout-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 700px) {
+      html { scroll-padding-top: 70px; }
+      .header-inner { min-height: 66px; }
+      .header-cta { display: none; }
+      .menu-toggle { display: grid; place-items: center; }
+      .main-nav { position: absolute; top: 100%; right: 0; left: 0; display: none; padding: 6px var(--gutter) 16px; border-bottom: 1px solid var(--line); background: var(--paper); }
+      .main-nav.is-open { display: grid; gap: 0; }
+      .main-nav a { padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
+      .hero-copy > p { font-size: 17px; }
+      .facts { grid-template-columns: 1fr; }
+      .facts li { padding: 12px 0; }
+      .facts li + li { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
+      .menu-row { grid-template-columns: 1fr; padding: 26px 0; }
+      .notes { grid-template-columns: 1fr; gap: 28px; }
+      .services-cta { flex-direction: column; align-items: stretch; text-align: left; }
       .about-grid { grid-template-columns: 1fr; }
-      .about-photo { max-width: 540px; }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
       .footer-grid > div:first-child { grid-column: 1 / -1; }
     }
-    @media (max-width: 440px) {
-      .product-title h3 { font-size: 21px; }
-      .service-extra { grid-template-columns: 1fr; }
+    @media (max-width: 480px) {
       .form-grid { grid-template-columns: 1fr; }
-      .field-full { grid-column: auto; }
-      .product-grid { gap: 10px; }
-      .product-content { padding: 12px; }
+      .product-grid { gap: 28px 12px; }
       .product-title { display: block; }
-      .product-price { display: block; margin-top: 4px; }
-      .product-content p { min-height: 0; }
+      .product-title h3 { font-size: 22px; }
+      .product-price { display: block; margin-top: 2px; }
       .footer-grid { grid-template-columns: 1fr; }
-      .footer-grid > div:first-child { grid-column: auto; }
       .copyright { flex-direction: column; gap: 4px; }
     }
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+      html { scroll-behavior: auto; }
+      .line > span, .rise, .hero-art canvas { animation: none !important; transform: none !important; opacity: 1 !important; }
     }
   </style>
 </head>
@@ -270,76 +217,82 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Et Et Mobile Salon home"><span class="brand-mark" aria-hidden="true">Et</span><span class="brand-copy">Et Et<small>Mobile Salon · Ibadan</small></span></a>
+      <a class="brand" href="#top" aria-label="Et Et Mobile Salon home">Et Et<small>Mobile salon, Ibadan</small></a>
       <nav class="main-nav" id="site-nav" aria-label="Main navigation">
-        <a href="#services">Services</a><a href="#book">Book an appointment</a><a href="#products">Products</a><a href="#about">About</a>
+        <a href="#services">Services</a><a href="#book">Book</a><a href="#products">Products</a><a href="#about">About</a>
       </nav>
-      <a class="button header-cta" href="#book">Book a visit <span aria-hidden="true">→</span></a>
+      <a class="button header-cta" href="#book">Book a visit</a>
       <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">☰</button>
     </div>
   </header>
+
   <main id="main">
     <section class="hero" id="top">
-      <div class="container hero-grid">
+      <div class="container">
         <div class="hero-copy">
-          <p class="eyebrow rise" style="--d:.2s">Personal grooming, made convenient</p>
-          <h1><span class="line"><span style="--d:.35s">Your salon visit.</span></span><span class="line"><span class="accent" style="--d:.55s">Your place.</span></span></h1>
-          <p class="rise" style="--d:.9s">Haircuts, colour, loc care and more — brought to your home, office or event in Ibadan. Pick a service and we’ll help find a time that works.</p>
-          <div class="hero-actions rise" style="--d:1.05s"><a class="button" href="#book">Book on WhatsApp <span aria-hidden="true">→</span></a><a class="button button-outline" href="#services">Explore services</a></div>
-          <p class="hero-caption rise" style="--d:1.2s">Serving Ibadan and nearby areas · Men and women welcome</p>
+          <h1><span class="line"><span style="--d:.25s">Grooming</span></span><span class="line"><span class="accent" style="--d:.45s">at your door.</span></span></h1>
+          <p class="rise" style="--d:.8s">Haircuts, shaving, colour, scalp care and locs at your home, office or event in Ibadan. Message us, agree a time, and we come to you.</p>
+          <div class="hero-actions rise" style="--d:.95s"><a class="button" href="#book">Book on WhatsApp</a><a class="text-link" href="#services">See services</a></div>
         </div>
       </div>
-      <div class="hero-art" id="hero-art" aria-hidden="true">
-        <canvas id="hair-canvas"></canvas>
-        <div class="hero-badge"><strong>At-home appointments</strong>Professional grooming, on your schedule.</div>
-      </div>
+      <div class="hero-art" id="hero-art" aria-hidden="true"><canvas id="hair-canvas"></canvas></div>
     </section>
-    <section class="benefits" aria-label="Why choose Et Et Mobile Salon"><div class="container benefit-row">
-      <div class="benefit"><span class="benefit-icon" aria-hidden="true">⌂</span><span><strong>We come to you</strong><span>Home, office or event</span></span></div>
-      <div class="benefit"><span class="benefit-icon" aria-hidden="true">◷</span><span><strong>Book around your day</strong><span>Agree on a time by WhatsApp</span></span></div>
-      <div class="benefit"><span class="benefit-icon" aria-hidden="true">✂</span><span><strong>Care for your style</strong><span>Grooming for men and women</span></span></div>
-    </div></section>
-    <section class="section services" id="services"><div class="container">
-      <div class="section-head"><p class="eyebrow">Our services</p><h2>Hair care and grooming, all in one place.</h2><p>From a fresh cut to colour, scalp care and locs, choose a service to book or ask a question. We’ll confirm the details and availability with you.</p></div>
-      <div class="service-grid">
-        <article class="service-card"><h3>Cuts &amp; Grooming</h3><ul class="service-list"><li>Haircuts<small>Classic cuts, fades and modern styles</small></li><li>Professional shaving<small>A clean, comfortable shave with professional tools</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I&#39;d like to book a haircut or shave." href="#">Book now</a></article>
-        <article class="service-card"><h3>Coloring</h3><ul class="service-list"><li>Hair dye<small>Full colour for a bold new look</small></li><li>Hair tinting<small>Softer tones and a refreshed shade</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I&#39;d like to ask about hair dye or tinting." href="#">Inquire now</a></article>
-        <article class="service-card"><h3>Hair &amp; Scalp Care</h3><ul class="service-list"><li>Relaxing hair washes<small>A soothing, deep-clean wash</small></li><li>Specialized scalp treatments<small>Targeted care for a healthy scalp</small></li><li>Lice treatments<small>Discreet, thorough and gentle</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I&#39;d like to ask about hair and scalp care." href="#">Inquire now</a></article>
-        <article class="service-card wide"><h3>Locs</h3><ul class="service-list"><li>Hair locking<small>Start your loc journey the right way</small></li><li>Relocking<small>Neat maintenance to keep locs tidy and strong</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I&#39;d like to book a locs appointment (locking or relocking)." href="#">Book now</a></article>
-        <article class="service-card wide"><h3>Retail</h3><ul class="service-list"><li>Curated product recommendations<small>Advice matched to your hair and skin</small></li><li>In-shop sales<small>Quality hair care products available to buy</small></li></ul><a class="button button-outline" href="#products">Shop products</a></article>
+
+    <div class="container"><ul class="facts"><li>Home, office or event</li><li>Times agreed on WhatsApp</li><li>Men and women welcome</li></ul></div>
+
+    <section class="section defer" id="services"><div class="container">
+      <h2>Services</h2>
+      <p class="lead">Hair care and grooming, brought to you. Choose a service to book or ask a question.</p>
+      <div class="menu">
+        <article class="menu-row"><h3>Cuts &amp; Grooming</h3><ul class="menu-list"><li>Haircuts<small>Classic cuts, fades and modern styles</small></li><li>Professional shaving<small>Clean and comfortable, with professional tools</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I'd like to book a haircut or shave." href="#">Book now</a></article>
+        <article class="menu-row"><h3>Coloring</h3><ul class="menu-list"><li>Hair dye<small>Full colour for a bold change</small></li><li>Hair tinting<small>Softer tones and a fresh shade</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I'd like to ask about hair dye or tinting." href="#">Inquire now</a></article>
+        <article class="menu-row"><h3>Hair &amp; Scalp Care</h3><ul class="menu-list"><li>Relaxing hair washes<small>A slow, deep-clean wash</small></li><li>Specialized scalp treatments<small>Targeted care for a healthy scalp</small></li><li>Lice treatments<small>Discreet, thorough and gentle</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I'd like to ask about hair and scalp care." href="#">Inquire now</a></article>
+        <article class="menu-row"><h3>Locs</h3><ul class="menu-list"><li>Hair locking<small>Start your locs properly</small></li><li>Relocking<small>Regular maintenance to keep locs tidy and strong</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I'd like to book a locs appointment (locking or relocking)." href="#">Book now</a></article>
+        <article class="menu-row"><h3>Retail</h3><ul class="menu-list"><li>Curated product recommendations<small>Advice to suit your hair and skin</small></li><li>In-shop sales<small>Hair care products you can buy from us</small></li></ul><a class="button button-outline" href="#products">Shop products</a></article>
       </div>
-      <div class="callout-row">
-        <div class="callout"><span class="badge">Home services available</span><h3>We come to you</h3><p>Mobile and at-home appointments are available. Stay comfortable while we bring the salon to your door.</p></div>
-        <div class="callout"><span class="badge">On request</span><h3>Specialist stylists</h3><p>Professional hair styling (hair making) and pedicure stylists can be arranged upon request. Just ask when you book.</p></div>
+      <div class="notes">
+        <div class="note"><p class="label">Home services available</p><h3>We come to you</h3><p>Mobile and at-home appointments are available. Tell us your area when you book.</p></div>
+        <div class="note"><p class="label">On request</p><h3>Specialist stylists</h3><p>Professional hair styling (hair making) and pedicure stylists can be arranged upon request. Mention it when you book.</p></div>
       </div>
-      <div class="service-extra"><div><strong>Not sure which service to choose?</strong><p>Message us and tell us what you’re looking for. We’ll help you work out the next step.</p></div><div><strong>Need a particular time or location?</strong><p>Share your area and preferred date when you book so we can confirm availability.</p></div></div>
-      <div class="services-cta"><h3>Ready for your appointment?</h3><p>Tell us what you need and we’ll confirm a time and place that works for you.</p><a class="button" href="#book">Book now <span aria-hidden="true">→</span></a></div>
+      <div class="services-cta"><div><h3>Ready to book?</h3><p>Tell us what you need and we’ll confirm a time and place.</p></div><a class="button" href="#book">Book now</a></div>
     </div></section>
-    <section class="section booking" id="book"><div class="container booking-layout">
-      <div class="booking-info"><p class="eyebrow">Appointment request</p><h2>Let’s get your visit started.</h2><p>Send your details securely through WhatsApp. Your appointment is confirmed once we reply and agree on a time.</p><ol class="booking-steps"><li><span><strong>Tell us what you need</strong><span>Choose a service or let us know you’re unsure.</span></span></li><li><span><strong>Share your preferred date and area</strong><span>We’re mobile around Ibadan and nearby areas.</span></span></li><li><span><strong>We’ll confirm together</strong><span>We’ll reply on WhatsApp to discuss a time.</span></span></li></ol></div>
-      <form class="booking-form" id="booking-form"><h3>Request an appointment</h3><p class="form-intro">Complete the details below to start a WhatsApp message.</p><div class="form-grid">
+
+    <section class="section booking defer" id="book"><div class="container booking-layout">
+      <div class="booking-info"><p class="label">Appointments</p><h2>Request a visit.</h2><p>Fill in the form and it opens WhatsApp with your details ready to send. Your appointment is confirmed once we reply and agree a time.</p><ol><li>Choose a service, or say you’re not sure.</li><li>Give us your area and a date that suits you.</li><li>We reply on WhatsApp to agree the time.</li></ol></div>
+      <form class="booking-form" id="booking-form"><h3>Your details</h3><p class="form-intro">This only opens a WhatsApp message. Nothing is sent until you press send.</p><div class="form-grid">
         <div class="field"><label for="bf-name">Your name</label><input id="bf-name" name="name" type="text" autocomplete="name" placeholder="e.g. Tola" required /></div>
         <div class="field"><label for="bf-service">Service</label><select id="bf-service" name="service" required><option value="">Select a service</option><option>Haircut</option><option>Professional shaving</option><option>Hair dye or tinting</option><option>Hair wash or scalp treatment</option><option>Lice treatment</option><option>Locs (locking or relocking)</option><option>Hair styling (on request)</option><option>Pedicure (on request)</option><option>Not sure yet</option></select></div>
         <div class="field"><label for="bf-date">Preferred date <span>(optional)</span></label><input id="bf-date" name="date" type="date" /></div>
         <div class="field"><label for="bf-location">Your area in Ibadan</label><input id="bf-location" name="location" type="text" autocomplete="address-level2" placeholder="e.g. Bodija" required /></div>
-      </div><button class="button" type="submit">Continue to WhatsApp <span aria-hidden="true">→</span></button><p class="privacy-note">This opens WhatsApp with your request. No booking is confirmed until we reply.</p></form>
+      </div><button class="button" type="submit">Continue to WhatsApp</button><p class="privacy-note">No booking is confirmed until we reply.</p></form>
     </div></section>
-    <section class="section products" id="products"><div class="container">
-      <div class="section-head"><p class="eyebrow">Grooming essentials</p><h2>Products for your routine.</h2><p>Ask us to check availability or add a product to your next salon visit.</p></div>
+
+    <section class="section defer" id="products"><div class="container">
+      <h2>Products</h2>
+      <p class="lead">What we use and sell. Message us to check what is in stock.</p>
       <div class="product-grid">
-        <article class="product-card"><img src="https://images.pexels.com/photos/39281916/pexels-photo-39281916.jpeg?auto=compress&cs=tinysrgb&h=500&w=600" alt="Beard oil bottles" width="600" height="480" loading="lazy" /><div class="product-content"><div class="product-title"><h3>Beard Oil</h3><span class="product-price">₦4,500</span></div><p>Softens and conditions, with a clean everyday scent.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to order the Beard Oil (₦4,500)." href="#">Ask to order →</a></div></article>
-        <article class="product-card"><img src="https://images.pexels.com/photos/38821137/pexels-photo-38821137.jpeg?auto=compress&cs=tinysrgb&h=500&w=600" alt="Hair pomade" width="600" height="480" loading="lazy" /><div class="product-content"><div class="product-title"><h3>Hair Pomade</h3><span class="product-price">₦5,000</span></div><p>Strong hold with a matte finish for your everyday style.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to order the Hair Pomade (₦5,000)." href="#">Ask to order →</a></div></article>
-        <article class="product-card"><img src="https://images.pexels.com/photos/40758734/pexels-photo-40758734.jpeg?auto=compress&cs=tinysrgb&h=500&w=600" alt="Face wash" width="600" height="480" loading="lazy" /><div class="product-content"><div class="product-title"><h3>Face Wash</h3><span class="product-price">₦3,800</span></div><p>A daily deep-clean wash for all skin types.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to order the Face Wash (₦3,800)." href="#">Ask to order →</a></div></article>
-        <article class="product-card"><img src="https://images.pexels.com/photos/39524227/pexels-photo-39524227.jpeg?auto=compress&cs=tinysrgb&h=500&w=600" alt="Moisturiser jars" width="600" height="480" loading="lazy" /><div class="product-content"><div class="product-title"><h3>Moisturiser</h3><span class="product-price">₦4,200</span></div><p>Light hydration to leave your skin feeling fresh.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to order the Moisturiser (₦4,200)." href="#">Ask to order →</a></div></article>
-        <article class="product-card"><img src="https://images.pexels.com/photos/13472061/pexels-photo-13472061.jpeg?auto=compress&cs=tinysrgb&h=500&w=600" alt="After-shave balm" width="600" height="480" loading="lazy" /><div class="product-content"><div class="product-title"><h3>After-Shave Balm</h3><span class="product-price">₦4,000</span></div><p>A soothing finish after a close shave or fresh fade.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to order the After-Shave Balm (₦4,000)." href="#">Ask to order →</a></div></article>
-        <article class="product-card"><img src="https://images.pexels.com/photos/7447145/pexels-photo-7447145.jpeg?auto=compress&cs=tinysrgb&h=500&w=600" alt="Beard care kit" width="600" height="480" loading="lazy" /><div class="product-content"><div class="product-title"><h3>Beard Care Kit</h3><span class="product-price">₦9,500</span></div><p>Oil, balm and comb together in one handy set.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to order the Beard Care Kit (₦9,500)." href="#">Ask to order →</a></div></article>
-      </div><p class="product-note">Prices are in Nigerian naira. Message us to check current availability.</p>
+        <article class="product"><img src="https://images.pexels.com/photos/39281916/pexels-photo-39281916.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/39281916/pexels-photo-39281916.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/39281916/pexels-photo-39281916.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Bottles of beard oil" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>Beard Oil</h3><span class="product-price">₦4,500</span></div><p>Softens and conditions, with a clean everyday scent.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Beard Oil (₦4,500)." href="#">Ask to order</a></article>
+        <article class="product"><img src="https://images.pexels.com/photos/38821137/pexels-photo-38821137.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/38821137/pexels-photo-38821137.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/38821137/pexels-photo-38821137.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Tin of hair pomade" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>Hair Pomade</h3><span class="product-price">₦5,000</span></div><p>Strong hold with a matte finish for everyday styles.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Hair Pomade (₦5,000)." href="#">Ask to order</a></article>
+        <article class="product"><img src="https://images.pexels.com/photos/40758734/pexels-photo-40758734.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/40758734/pexels-photo-40758734.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/40758734/pexels-photo-40758734.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Face wash bottle" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>Face Wash</h3><span class="product-price">₦3,800</span></div><p>A daily deep-clean wash for all skin types.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Face Wash (₦3,800)." href="#">Ask to order</a></article>
+        <article class="product"><img src="https://images.pexels.com/photos/39524227/pexels-photo-39524227.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/39524227/pexels-photo-39524227.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/39524227/pexels-photo-39524227.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Jars of moisturiser" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>Moisturiser</h3><span class="product-price">₦4,200</span></div><p>Light hydration that leaves skin feeling fresh.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Moisturiser (₦4,200)." href="#">Ask to order</a></article>
+        <article class="product"><img src="https://images.pexels.com/photos/13472061/pexels-photo-13472061.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/13472061/pexels-photo-13472061.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/13472061/pexels-photo-13472061.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="After-shave balm" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>After-Shave Balm</h3><span class="product-price">₦4,000</span></div><p>Soothes the skin after a close shave or fresh fade.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the After-Shave Balm (₦4,000)." href="#">Ask to order</a></article>
+        <article class="product"><img src="https://images.pexels.com/photos/7447145/pexels-photo-7447145.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/7447145/pexels-photo-7447145.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/7447145/pexels-photo-7447145.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Beard care kit" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>Beard Care Kit</h3><span class="product-price">₦9,500</span></div><p>Oil, balm and comb together in one set.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Beard Care Kit (₦9,500)." href="#">Ask to order</a></article>
+      </div>
+      <p class="product-note">Prices are in Nigerian naira.</p>
     </div></section>
-    <section class="section about" id="about"><div class="container about-grid"><div class="about-photo"><img src="https://images.pexels.com/photos/34702982/pexels-photo-34702982.jpeg?auto=compress&cs=tinysrgb&h=900&w=900" alt="A stylist working carefully on a haircut" width="900" height="945" loading="lazy" /></div><div class="about-copy"><p class="eyebrow">About Et Et</p><h2>Good grooming should fit your day.</h2><p>Et Et Mobile Salon began with a simple idea: <strong>you shouldn’t have to settle for whichever salon happens to be nearby.</strong></p><p>We bring grooming to your home, office or event in Ibadan. From a regular haircut to colour or loc maintenance, we’ll discuss your needs and arrange a visit that suits you.</p><p>Every appointment is personal. Have a question before booking? Get in touch and we’ll be glad to help.</p><a class="about-link" href="https://www.tiktok.com/@et_etsalon" target="_blank" rel="noopener noreferrer">See our recent work on TikTok →</a></div></div></section>
-    <section class="closing"><div class="container"><p class="eyebrow">Appointments in Ibadan</p><h2>Ready to book your visit?</h2><p>Send us a message and we’ll help you find a time that works.</p><a class="button" data-wa="Hello Et Et Mobile Salon! I'd like to book an appointment." href="#">Chat with us on WhatsApp →</a></div></section>
+
+    <section class="section about defer" id="about"><div class="container about-grid">
+      <div class="about-photo"><img src="https://images.pexels.com/photos/34702982/pexels-photo-34702982.jpeg?auto=compress&cs=tinysrgb&h=700&w=640" srcset="https://images.pexels.com/photos/34702982/pexels-photo-34702982.jpeg?auto=compress&cs=tinysrgb&h=700&w=640 640w, https://images.pexels.com/photos/34702982/pexels-photo-34702982.jpeg?auto=compress&cs=tinysrgb&h=1100&w=1000 1000w" sizes="(max-width: 900px) 100vw, 480px" alt="A stylist cutting a client's hair" width="640" height="700" loading="lazy" decoding="async" /></div>
+      <div class="about-copy"><p class="label">About Et Et</p><h2>A salon that comes to you.</h2><p>Et Et Mobile Salon started with a simple idea: <strong>you shouldn’t have to settle for whichever salon happens to be nearby.</strong></p><p>We bring grooming to your home, office or event in Ibadan, from a regular haircut to colour or loc maintenance. Tell us what you need and we’ll arrange a visit that suits you.</p><a class="text-link" href="https://www.tiktok.com/@et_etsalon" target="_blank" rel="noopener noreferrer">See our recent work on TikTok</a></div>
+    </div></section>
+
+    <section class="closing defer"><div class="container"><h2>Book a visit.</h2><p>Send us a message and we’ll find a time that works.</p><a class="button" data-wa="Hello Et Et Mobile Salon! I'd like to book an appointment." href="#">Chat on WhatsApp</a></div></section>
   </main>
-  <footer class="footer"><div class="container"><div class="footer-grid"><div><div class="footer-brand">Et Et Mobile Salon</div><p>Mobile grooming for men and women. We come to your home, office or event in Ibadan and nearby areas.</p></div><div><h3>Explore</h3><ul><li><a href="#services">Services</a></li><li><a href="#book">Book an appointment</a></li><li><a href="#products">Products</a></li><li><a href="#about">About Et Et</a></li></ul></div><div><h3>Contact</h3><ul><li><a data-wa="Hello Et Et Mobile Salon!" href="#">WhatsApp</a></li><li><a href="tel:+2349017246110">0901 724 6110</a></li><li><a href="https://www.tiktok.com/@et_etsalon" target="_blank" rel="noopener noreferrer">TikTok @et_etsalon</a></li></ul></div></div><div class="copyright"><span>© <span id="year">2026</span> Et Et Mobile Salon</span><span>Serving Ibadan and nearby areas</span></div></div></footer>
-  <a class="whatsapp-float" data-wa="Hello Et Et Mobile Salon!" href="#" aria-label="Chat with Et Et Mobile Salon on WhatsApp">✳</a>
+
+  <footer class="footer defer"><div class="container"><div class="footer-grid"><div><div class="footer-brand">Et Et Mobile Salon</div><p>Mobile grooming for men and women. We come to your home, office or event in Ibadan and nearby areas.</p></div><div><h3>Explore</h3><ul><li><a href="#services">Services</a></li><li><a href="#book">Book an appointment</a></li><li><a href="#products">Products</a></li><li><a href="#about">About</a></li></ul></div><div><h3>Contact</h3><ul><li><a data-wa="Hello Et Et Mobile Salon!" href="#">WhatsApp</a></li><li><a href="tel:+2349017246110">0901 724 6110</a></li><li><a href="https://www.tiktok.com/@et_etsalon" target="_blank" rel="noopener noreferrer">TikTok @et_etsalon</a></li></ul></div></div><div class="copyright"><span>© <span id="year">2026</span> Et Et Mobile Salon</span><span>Serving Ibadan and nearby areas</span></div></div></footer>
+
+  <a class="wa-float" data-wa="Hello Et Et Mobile Salon!" href="#" aria-label="Chat with Et Et Mobile Salon on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.4-.5c.1-.2.1-.4 0-.5L9.4 7.3c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-.9 1.7-.4 2.9.8 2 2.4 3.7 4.4 4.7 1.7.8 2.6.9 3.5.7.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2Z"/></svg></a>
+
   <script>
     const WHATSAPP_NUMBER = '2349017246110';
     function waLink(message) {
@@ -359,15 +312,9 @@
       menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       menuButton.textContent = open ? '×' : '☰';
     }
-    menuButton.addEventListener('click', function () {
-      setMenuOpen(!navigation.classList.contains('is-open'));
-    });
-    navigation.querySelectorAll('a').forEach(function (link) {
-      link.addEventListener('click', function () { setMenuOpen(false); });
-    });
-    document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape') setMenuOpen(false);
-    });
+    menuButton.addEventListener('click', function () { setMenuOpen(!navigation.classList.contains('is-open')); });
+    navigation.querySelectorAll('a').forEach(function (link) { link.addEventListener('click', function () { setMenuOpen(false); }); });
+    document.addEventListener('keydown', function (event) { if (event.key === 'Escape') setMenuOpen(false); });
 
     const bookingForm = document.getElementById('booking-form');
     const dateInput = document.getElementById('bf-date');
@@ -387,9 +334,11 @@
     });
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+
   <script>
-    /* Hero: flowing-hair composition. Layered bundles of strands sweep in,
-       drift with depth (pointer + scroll parallax) and catch a moving light. */
+    /* Hero artwork: bundles of hair drawn in ink on paper. Each lock is a soft
+       shaded ribbon with fine strands over it and a pale sheen that drifts
+       across. Runs at 30fps, pauses off-screen, and freezes if the device is slow. */
     (function () {
       var art = document.getElementById('hero-art');
       var canvas = document.getElementById('hair-canvas');
@@ -397,15 +346,12 @@
       if (!art || !canvas || !canvas.getContext) return;
       var ctx = canvas.getContext('2d');
       var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var W = 0, H = 0, dpr = 1, N = 30, compact = null, locks = [];
-      var running = false, onScreen = true, raf = 0, t0 = 0;
+      var W = 0, H = 0, N = 28, compact = null, locks = [];
+      var running = false, onScreen = true, raf = 0, t0 = 0, last = 0, slow = 0, frames = 0;
       var ptr = { x: 0, y: 0, tx: 0, ty: 0 };
-      var px = new Float32Array(64), py = new Float32Array(64);
-      var cx = new Float32Array(64), cy = new Float32Array(64), nx = new Float32Array(64), ny = new Float32Array(64);
-
-      /* champagne, gold, copper, rosewood, sage */
-      var PALETTE = ['246,226,190', '226,184,116', '204,134,96', '178,98,80', '136,184,152'];
-      var SHINE = '255,243,220';
+      var F = function (n) { return new Float32Array(n); };
+      var px = F(64), py = F(64), cx = F(64), cy = F(64), nx = F(64), ny = F(64), ax = F(64), ay = F(64), bx = F(64), by = F(64);
+      var INK = '31,58,42', CLAY = '168,93,67';
 
       function seeded(seed) {
         return function () {
@@ -418,33 +364,28 @@
       function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
 
       function build() {
-        var rnd = seeded(11);
-        var nLocks = compact ? 6 : 9;
-        var per = compact ? 12 : 22;
-        N = compact ? 22 : 30;
+        var rnd = seeded(23);
+        var nLocks = compact ? 5 : 7;
+        var per = compact ? 10 : 15;
+        N = compact ? 20 : 28;
         locks = [];
         for (var i = 0; i < nLocks; i++) {
-          var z = 0.15 + 0.85 * (i / (nLocks - 1));
+          var z = 0.2 + 0.8 * (i / (nLocks - 1));
           var side = i % 2 ? 1 : -1;
-          var r = rnd(), ci;
-          if (i === 1) ci = 4;
-          else if (z > 0.7) ci = r < 0.5 ? 0 : 1;
-          else if (z > 0.4) ci = r < 0.5 ? 1 : 2;
-          else ci = r < 0.6 ? 3 : 2;
           var L = {
-            z: z, rgb: PALETTE[ci],
-            rx: compact ? 0.35 + rnd() * 0.65 : 0.30 + rnd() * 0.75,
+            z: z, clay: i % 3 === 2,
+            rx: compact ? 0.3 + rnd() * 0.7 : 0.28 + rnd() * 0.8,
             c1: -side * (0.4 + rnd() * 0.6), c2: side * (0.3 + rnd() * 0.7), c3: -side * (rnd() * 0.8),
             d1: rnd() * 0.12 - 0.06, d2: rnd() * 0.14 - 0.07,
             ph: rnd() * 6.28, ph2: rnd() * 6.28, k: 1.2 + rnd() * 1.4,
-            wf: 0.045 + 0.06 * z, strands: []
+            wf: 0.05 + 0.065 * z, strands: []
           };
           for (var j = 0; j < per; j++) {
             L.strands.push({
-              u: clamp(-1 + 2 * (j + rnd() * 0.6 - 0.3) / (per - 1), -1.15, 1.15),
-              a: 0.55 + rnd() * 0.45, w: 0.5 + rnd() * 0.9,
-              sp: 0.4 + rnd() * 0.8, f: 2 + rnd() * 3, ph: rnd() * 6.28,
-              amp: 0.4 + rnd() * 0.9, delay: rnd() * 0.35, hl: rnd()
+              u: clamp(-1 + 2 * (j + rnd() * 0.6 - 0.3) / (per - 1), -1.1, 1.1),
+              a: 0.5 + rnd() * 0.5, w: 0.6 + rnd() * 0.8,
+              sp: 0.35 + rnd() * 0.6, f: 2 + rnd() * 3, ph: rnd() * 6.28,
+              amp: 0.4 + rnd() * 0.9, delay: rnd() * 0.35
             });
           }
           locks.push(L);
@@ -455,23 +396,23 @@
         var rect = art.getBoundingClientRect();
         if (!rect.width || !rect.height) return;
         W = rect.width; H = rect.height;
-        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
         canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         var c = W < 700;
         if (c !== compact || !locks.length) { compact = c; build(); }
-        if (reduce) draw(6, 10);
+        if (!running) draw(reduce || slow ? 6 : (performance.now() / 1000 - t0), 10);
       }
 
       function centre(L, time, ox, oy) {
         var x0 = L.rx * W + ox, y0 = -0.08 * H + oy;
-        var x1 = x0 + L.c1 * W * 0.40 + Math.sin(time * 0.35 + L.ph) * W * 0.035, y1 = H * (0.26 + L.d1) + oy;
-        var x2 = x0 + L.c2 * W * 0.50 + Math.cos(time * 0.28 + L.ph * 1.3) * W * 0.045, y2 = H * (0.64 + L.d2) + oy;
-        var x3 = x0 + L.c3 * W * 0.26 + Math.sin(time * 0.22 + L.ph * 0.7) * W * 0.05, y3 = H * 1.10 + oy;
-        var j, t, m, b0, b1, b2, b3;
+        var x1 = x0 + L.c1 * W * 0.40 + Math.sin(time * 0.3 + L.ph) * W * 0.03, y1 = H * (0.26 + L.d1) + oy;
+        var x2 = x0 + L.c2 * W * 0.50 + Math.cos(time * 0.24 + L.ph * 1.3) * W * 0.04, y2 = H * (0.64 + L.d2) + oy;
+        var x3 = x0 + L.c3 * W * 0.26 + Math.sin(time * 0.2 + L.ph * 0.7) * W * 0.045, y3 = H * 1.10 + oy;
+        var j, t, m;
         for (j = 0; j <= N; j++) {
           t = j / N; m = 1 - t;
-          b0 = m * m * m; b1 = 3 * m * m * t; b2 = 3 * m * t * t; b3 = t * t * t;
+          var b0 = m * m * m, b1 = 3 * m * m * t, b2 = 3 * m * t * t, b3 = t * t * t;
           cx[j] = b0 * x0 + b1 * x1 + b2 * x2 + b3 * x3;
           cy[j] = b0 * y0 + b1 * y1 + b2 * y2 + b3 * y3;
         }
@@ -483,110 +424,120 @@
         }
       }
 
-      function trace(from, to) {
-        ctx.beginPath();
-        ctx.moveTo(px[from], py[from]);
-        for (var j = from + 1; j < to; j++) {
-          ctx.quadraticCurveTo(px[j], py[j], (px[j] + px[j + 1]) / 2, (py[j] + py[j + 1]) / 2);
+      function offsetLine(L, hwBase, u, S, time, unit, jmax, xs, ys) {
+        for (var j = 0; j <= jmax; j++) {
+          var t = j / N;
+          var hw = hwBase * (0.32 + 0.68 * (0.5 + 0.5 * Math.sin(t * L.k * Math.PI + L.ph2))) * (1 + 0.9 * t * t);
+          var off = u * hw;
+          if (S) off += Math.sin(time * S.sp + t * S.f + S.ph) * S.amp * t * unit * 0.02;
+          xs[j] = cx[j] + nx[j] * off; ys[j] = cy[j] + ny[j] * off;
         }
-        ctx.lineTo(px[to], py[to]);
+      }
+
+      function ribbon(jmax) {
+        ctx.beginPath();
+        ctx.moveTo(ax[0], ay[0]);
+        var j;
+        for (j = 1; j <= jmax; j++) ctx.lineTo(ax[j], ay[j]);
+        for (j = jmax; j >= 0; j--) ctx.lineTo(bx[j], by[j]);
+        ctx.closePath();
+      }
+
+      function trace(xs, ys, jmax) {
+        ctx.beginPath();
+        ctx.moveTo(xs[0], ys[0]);
+        for (var j = 1; j < jmax; j++) ctx.quadraticCurveTo(xs[j], ys[j], (xs[j] + xs[j + 1]) / 2, (ys[j] + ys[j + 1]) / 2);
+        ctx.lineTo(xs[jmax], ys[jmax]);
       }
 
       function draw(time, e) {
         if (!W || !H) return;
         ctx.clearRect(0, 0, W, H);
-        /* key light, drifting slowly */
-        ctx.globalCompositeOperation = 'source-over';
-        var lx = W * (0.78 + 0.06 * Math.sin(time * 0.25)) + ptr.x * 30;
-        var ly = H * (0.22 + 0.05 * Math.cos(time * 0.21)) + ptr.y * 20;
-        var g = ctx.createRadialGradient(lx, ly, 0, lx, ly, Math.max(W, H) * 0.6);
-        g.addColorStop(0, 'rgba(244,214,160,0.22)');
-        g.addColorStop(0.45, 'rgba(214,160,110,0.07)');
-        g.addColorStop(1, 'rgba(214,160,110,0)');
-        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-
-        ctx.globalCompositeOperation = 'lighter';
         ctx.lineCap = 'round'; ctx.lineJoin = 'round';
         var scrollY = window.pageYOffset || 0;
         var unit = Math.min(W, H * 1.2);
 
         for (var li = 0; li < locks.length; li++) {
           var L = locks[li];
-          centre(L, time, ptr.x * 28 * L.z, ptr.y * 16 * L.z - scrollY * 0.05 * L.z);
+          var lead = clamp((e - 0.15 - li * 0.13) / 2.0, 0, 1);
+          if (lead <= 0) continue;
+          var leadProg = 1 - Math.pow(1 - lead, 3);
+          var jlock = Math.max(2, Math.floor(leadProg * N));
+          centre(L, time, ptr.x * 22 * L.z, ptr.y * 12 * L.z - scrollY * 0.04 * L.z);
           var hwBase = L.wf * unit;
+
+          /* shaded body of the lock */
+          offsetLine(L, hwBase, -1.05, null, time, unit, jlock, ax, ay);
+          offsetLine(L, hwBase, 1.05, null, time, unit, jlock, bx, by);
+          ribbon(jlock);
+          ctx.fillStyle = 'rgba(' + INK + ',' + (0.05 + 0.07 * L.z).toFixed(3) + ')';
+          ctx.fill();
+          /* pale sheen drifting across the lock */
+          var uc = 0.55 * Math.sin(time * 0.28 + L.ph);
+          offsetLine(L, hwBase, uc - 0.2, null, time, unit, jlock, ax, ay);
+          offsetLine(L, hwBase, uc + 0.2, null, time, unit, jlock, bx, by);
+          ribbon(jlock);
+          ctx.fillStyle = 'rgba(255,252,244,' + (0.5 * L.z).toFixed(3) + ')';
+          ctx.fill();
+
+          /* fine strands */
           for (var si = 0; si < L.strands.length; si++) {
             var S = L.strands[si];
-            var lp = clamp((e - 0.2 - li * 0.12 - S.delay) / 2.0, 0, 1);
+            var lp = clamp((e - 0.2 - li * 0.13 - S.delay) / 2.0, 0, 1);
             if (lp <= 0) continue;
-            var prog = 1 - Math.pow(1 - lp, 3);
-            var jmax = Math.max(2, Math.floor(prog * N));
-            for (var j = 0; j <= jmax; j++) {
-              var t = j / N;
-              var hw = hwBase * (0.32 + 0.68 * (0.5 + 0.5 * Math.sin(t * L.k * Math.PI + L.ph2))) * (1 + 0.9 * t * t);
-              var wave = Math.sin(time * S.sp + t * S.f + S.ph) * S.amp * t * unit * 0.02;
-              var off = S.u * hw + wave;
-              px[j] = cx[j] + nx[j] * off; py[j] = cy[j] + ny[j] * off;
-            }
-            var fade = Math.min(1, lp * 3);
-            /* body of the strand */
-            if (L.z > 0.6) {
-              ctx.strokeStyle = 'rgba(' + L.rgb + ',' + (0.035 * fade).toFixed(3) + ')';
-              ctx.lineWidth = 7 + 5 * L.z;
-              trace(0, jmax); ctx.stroke();
-            }
-            var far = L.z < 0.4;
-            ctx.strokeStyle = 'rgba(' + L.rgb + ',' + (S.a * (0.13 + 0.18 * L.z) * (far ? 0.8 : 1) * fade).toFixed(3) + ')';
-            ctx.lineWidth = S.w * (0.8 + 1.9 * L.z) * (far ? 1.5 : 1);
-            trace(0, jmax); ctx.stroke();
-            /* travelling highlight */
-            var tc = (time * 0.06 + S.hl + L.ph * 0.1) % 1;
-            var a0 = Math.max(0, Math.floor((tc - 0.09) * N));
-            var a1 = Math.min(jmax, Math.ceil((tc + 0.09) * N));
-            if (a1 - a0 >= 2) {
-              var shimmer = 0.6 + 0.4 * Math.sin(time * 1.3 + S.ph);
-              ctx.strokeStyle = 'rgba(' + SHINE + ',' + (0.55 * L.z * shimmer * fade).toFixed(3) + ')';
-              ctx.lineWidth = 0.5 + 0.7 * L.z;
-              trace(a0, a1); ctx.stroke();
-            }
+            var jmax = Math.max(2, Math.floor((1 - Math.pow(1 - lp, 3)) * N));
+            offsetLine(L, hwBase, S.u, S, time, unit, jmax, px, py);
+            var rgb = (L.clay && si % 5 === 0) ? CLAY : INK;
+            ctx.strokeStyle = 'rgba(' + rgb + ',' + (S.a * (0.28 + 0.5 * L.z) * Math.min(1, lp * 3)).toFixed(3) + ')';
+            ctx.lineWidth = S.w * (0.6 + 0.9 * L.z);
+            trace(px, py, jmax); ctx.stroke();
           }
         }
-        ctx.globalCompositeOperation = 'source-over';
       }
 
       function loop(now) {
-        raf = 0;
-        if (!running) return;
+        raf = requestAnimationFrame(loop);
+        if (now - last < 33) return;
+        last = now;
         var time = now / 1000;
         ptr.x += (ptr.tx - ptr.x) * 0.06; ptr.y += (ptr.ty - ptr.y) * 0.06;
+        var s = performance.now();
         draw(time, time - t0);
-        raf = requestAnimationFrame(loop);
+        frames++;
+        if (performance.now() - s > 9) slow++;
+        /* if drawing is costly on this device, settle into a still frame */
+        if (frames === 60 && slow > 30) { stop(); slow = 1; draw(6, 10); }
       }
       function start() {
-        if (running || reduce || !onScreen || document.hidden) return;
+        if (running || reduce || slow || !onScreen || document.hidden) return;
         running = true;
         if (!t0) t0 = performance.now() / 1000;
         raf = requestAnimationFrame(loop);
       }
       function stop() { running = false; if (raf) cancelAnimationFrame(raf); raf = 0; }
 
-      if (hero) {
-        hero.addEventListener('pointermove', function (ev) {
-          ptr.tx = (ev.clientX / window.innerWidth - 0.5) * 2;
-          ptr.ty = (ev.clientY / window.innerHeight - 0.5) * 2;
-        }, { passive: true });
-        hero.addEventListener('pointerleave', function () { ptr.tx = 0; ptr.ty = 0; });
+      function init() {
+        if (hero) {
+          hero.addEventListener('pointermove', function (ev) {
+            ptr.tx = (ev.clientX / window.innerWidth - 0.5) * 2;
+            ptr.ty = (ev.clientY / window.innerHeight - 0.5) * 2;
+          }, { passive: true });
+          hero.addEventListener('pointerleave', function () { ptr.tx = 0; ptr.ty = 0; });
+        }
+        if ('ResizeObserver' in window) new ResizeObserver(resize).observe(art);
+        else window.addEventListener('resize', resize);
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function (entries) {
+            onScreen = entries[0].isIntersecting;
+            if (onScreen) start(); else stop();
+          }, { threshold: 0 }).observe(art);
+        }
+        document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+        if (!t0) t0 = performance.now() / 1000;
+        resize();
+        if (reduce) draw(6, 10); else start();
       }
-      if ('ResizeObserver' in window) new ResizeObserver(resize).observe(art);
-      else window.addEventListener('resize', resize);
-      if ('IntersectionObserver' in window) {
-        new IntersectionObserver(function (entries) {
-          onScreen = entries[0].isIntersecting;
-          if (onScreen) start(); else stop();
-        }, { threshold: 0 }).observe(art);
-      }
-      document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
-      resize();
-      start();
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
     })();
   </script>
 </body>
