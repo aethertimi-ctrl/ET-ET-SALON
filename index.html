@@ -489,13 +489,13 @@
       const date = values.date.value;
       const time = values.time.value;
       const notes = values.notes.value.trim();
-      const message = 'Hello Et Et Mobile Salon! I\\'d like to request an appointment.\\n' +
-        'Name: ' + values.name.value.trim() + '\\n' +
-        'Service: ' + values.service.value + '\\n' +
-        (date ? 'Preferred date: ' + date + '\\n' : '') +
-        (time ? 'Preferred time: ' + time + '\\n' : '') +
-        'Location: ' + values.location.value.trim() + '\\n' +
-        (notes ? 'Additional details: ' + notes + '\\n' : '') +
+      const message = 'Hello Et Et Mobile Salon! I\'d like to request an appointment.\n' +
+        'Name: ' + values.name.value.trim() + '\n' +
+        'Service: ' + values.service.value + '\n' +
+        (date ? 'Preferred date: ' + date + '\n' : '') +
+        (time ? 'Preferred time: ' + time + '\n' : '') +
+        'Location: ' + values.location.value.trim() + '\n' +
+        (notes ? 'Additional details: ' + notes + '\n' : '') +
         'Please let me know your available times.';
       const whatsappUrl = waLink(message);
       const whatsappWindow = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
