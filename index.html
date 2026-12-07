@@ -12,7 +12,7 @@
   <meta property="og:image" content="https://images.pexels.com/photos/34702982/pexels-photo-34702982.jpeg?auto=compress&cs=tinysrgb&h=800&w=640" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -36,15 +36,15 @@
       --brand: #28523b;
       --brand-hover: #1d402d;
       --accent: #bd694d;
-      --serif: 'Playfair Display', Georgia, serif;
-      --sans: 'DM Sans', system-ui, sans-serif;
+      --serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+      --sans: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
       --content: 1180px;
       --gutter: clamp(20px, 5vw, 56px);
       --shadow: 0 16px 40px rgba(29, 48, 34, .08);
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 88px; }
-    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
     img { display: block; max-width: 100%; }
     a { color: inherit; }
     button, input, select { font: inherit; }
@@ -52,17 +52,17 @@
     .skip-link { position: absolute; z-index: 100; top: -60px; left: 16px; padding: 10px 16px; background: var(--surface); color: var(--ink); }
     .skip-link:focus { top: 12px; }
     :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    .eyebrow { margin: 0 0 12px; color: var(--brand); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .eyebrow { margin: 0 0 12px; color: var(--brand); font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
     h1, h2, h3, p { margin-top: 0; }
-    h1, h2, h3 { line-height: 1.12; }
-    h1, h2 { font-family: var(--serif); font-weight: 500; letter-spacing: -.03em; }
-    h1 { margin-bottom: 20px; font-size: clamp(48px, 6.5vw, 78px); }
-    h2 { margin-bottom: 14px; font-size: clamp(36px, 4.5vw, 54px); }
-    h3 { margin-bottom: 9px; font-size: 20px; }
+    h1, h2, h3 { line-height: 1.1; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -.01em; }
+    h1 { margin-bottom: 20px; font-size: clamp(50px, 8vw, 88px); letter-spacing: -.02em; }
+    h2 { margin-bottom: 14px; font-size: clamp(40px, 5.5vw, 60px); }
+    h3 { margin-bottom: 9px; font-size: 24px; }
     .section { padding: clamp(64px, 8vw, 104px) 0; }
     .section-head { max-width: 670px; margin-bottom: 38px; }
     .section-head p:last-child { margin-bottom: 0; color: var(--muted); }
-    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 12px 19px; border: 1px solid var(--brand); border-radius: 6px; background: var(--brand); color: white; font-size: 14px; font-weight: 700; text-decoration: none; transition: background .18s ease, transform .18s ease; }
+    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 12px 19px; border: 1px solid var(--brand); border-radius: 6px; background: var(--brand); color: white; font-family: var(--sans); font-size: 15.5px; font-weight: 600; text-decoration: none; transition: background .18s ease, transform .18s ease; }
     .button:hover { background: var(--brand-hover); transform: translateY(-1px); }
     .button-outline { background: transparent; color: var(--brand); }
     .button-outline:hover { background: var(--brand); color: white; }
@@ -72,11 +72,11 @@
     .site-header { position: sticky; z-index: 30; top: 0; background: rgba(248,247,243,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
     .header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; flex: none; }
-    .brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--brand); color: white; font: 600 17px var(--serif); }
-    .brand-copy { display: grid; font: 600 17px/1.15 var(--serif); }
-    .brand-copy small { margin-top: 4px; color: var(--muted); font: 10px/1.3 var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+    .brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--brand); color: white; font: 700 22px var(--serif); }
+    .brand-copy { display: grid; font: 700 21px/1.1 var(--serif); }
+    .brand-copy small { margin-top: 4px; color: var(--muted); font: 500 11.5px/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; }
     .main-nav { display: flex; align-items: center; gap: clamp(18px, 2.7vw, 34px); }
-    .main-nav a { padding: 8px 0; color: #48534a; font-size: 13px; font-weight: 600; text-decoration: none; }
+    .main-nav a { padding: 8px 0; color: #48534a; font-size: 15px; font-weight: 500; text-decoration: none; }
     .main-nav a:hover { color: var(--brand); }
     .header-cta { flex: none; }
     .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--brand); cursor: pointer; font-size: 21px; }
@@ -86,57 +86,67 @@
     .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: clamp(40px, 7vw, 86px); }
     .hero-copy { max-width: 600px; }
     .hero-copy h1 span { color: var(--brand); }
-    .hero-copy > p:not(.eyebrow) { max-width: 490px; margin-bottom: 25px; color: var(--muted); font-size: 17px; }
+    .hero-copy > p:not(.eyebrow) { max-width: 500px; margin-bottom: 25px; color: var(--muted); font-size: 18px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-caption { margin: 19px 0 0; color: var(--muted); font-size: 12px; }
+    .hero-caption { margin: 19px 0 0; color: var(--muted); font-size: 14px; }
     .hero-photo { position: relative; min-width: 0; }
     .hero-photo img { width: 100%; aspect-ratio: 1.03 / 1; object-fit: cover; border-radius: 10px; }
-    .photo-badge { position: absolute; right: -15px; bottom: 20px; max-width: 205px; padding: 14px 17px; border-radius: 7px; background: var(--surface); box-shadow: var(--shadow); font-size: 12px; }
-    .photo-badge strong { display: block; margin-bottom: 2px; color: var(--brand); font-size: 14px; }
+    .photo-badge { position: absolute; right: -15px; bottom: 20px; max-width: 205px; padding: 14px 17px; border-radius: 7px; background: var(--surface); box-shadow: var(--shadow); font-size: 14px; }
+    .photo-badge strong { display: block; margin-bottom: 2px; color: var(--brand); font-size: 16px; }
     .benefits { background: var(--brand); color: white; }
     .benefit-row { display: grid; grid-template-columns: repeat(3, 1fr); }
     .benefit { display: flex; align-items: center; gap: 13px; padding: 20px clamp(14px, 3vw, 32px); }
     .benefit + .benefit { border-left: 1px solid rgba(255,255,255,.2); }
     .benefit-icon { width: 38px; height: 38px; flex: none; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.45); border-radius: 50%; font-size: 17px; }
-    .benefit strong { display: block; font-size: 13px; }
-    .benefit span:last-child { color: #dce7dc; font-size: 11px; }
+    .benefit strong { display: block; font-size: 15px; }
+    .benefit span:last-child { color: #dce7dc; font-size: 14px; }
 
     /* Services */
     .services { background: var(--surface); }
-    .service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-    .service-card { min-height: 218px; display: flex; flex-direction: column; padding: 22px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
+    .service-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+    .service-card { grid-column: span 2; display: flex; flex-direction: column; padding: 28px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
+    .service-card.wide { grid-column: span 3; }
     .service-card:hover { transform: translateY(-3px); border-color: #b6c8b7; box-shadow: var(--shadow); }
-    .service-number { margin-bottom: 21px; color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .1em; }
-    .service-card h3 { margin-bottom: 8px; font: 600 21px var(--serif); }
-    .service-card p { margin-bottom: 18px; color: var(--muted); font-size: 12px; }
-    .service-card a { margin-top: auto; color: var(--brand); font-size: 12px; font-weight: 700; text-decoration: none; }
-    .service-card a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    .service-extra { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; padding: 20px 22px; border-radius: 8px; background: var(--surface-soft); }
-    .service-extra strong { display: block; margin-bottom: 3px; font-size: 13px; }
-    .service-extra p { margin: 0; color: var(--muted); font-size: 12px; }
+    .service-card h3 { margin-bottom: 16px; font: 600 25px/1.15 var(--serif); letter-spacing: -.005em; }
+    .service-list { display: grid; gap: 14px; margin: 0 0 24px; padding: 0; list-style: none; }
+    .service-list li { color: var(--ink); font-size: 17px; font-weight: 500; line-height: 1.4; }
+    .service-list li small { display: block; margin-top: 2px; color: var(--muted); font-size: 15px; font-weight: 400; line-height: 1.5; }
+    .service-card .button { margin-top: auto; width: 100%; }
+    .callout-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 22px; }
+    .callout { padding: 26px 28px; border-radius: 10px; background: var(--brand); color: white; }
+    .badge { display: inline-block; margin-bottom: 12px; padding: 5px 12px; border: 1px solid rgba(255,255,255,.4); border-radius: 999px; background: rgba(255,255,255,.12); color: white; font: 700 12.5px/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; }
+    .callout h3 { margin-bottom: 8px; font: 600 26px/1.15 var(--serif); }
+    .callout p { margin: 0; color: #e4ede5; font-size: 16.5px; }
+    .service-extra { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 22px; padding: 22px 24px; border-radius: 10px; background: var(--surface-soft); }
+    .service-extra strong { display: block; margin-bottom: 3px; font-size: 16px; font-weight: 600; }
+    .service-extra p { margin: 0; color: var(--muted); font-size: 15px; }
+    .services-cta { margin-top: 22px; padding: 40px 24px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-soft); text-align: center; }
+    .services-cta h3 { margin-bottom: 8px; font: 600 clamp(30px, 4.5vw, 40px)/1.1 var(--serif); }
+    .services-cta p { max-width: 460px; margin: 0 auto 22px; color: var(--muted); }
+    .services-cta .button { min-height: 54px; padding-inline: 30px; font-size: 16px; }
 
     /* Booking */
     .booking { background: var(--surface-soft); }
     .booking-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(35px, 7vw, 90px); align-items: start; }
     .booking-info { position: sticky; top: 110px; }
-    .booking-info > p:not(.eyebrow) { max-width: 390px; color: var(--muted); font-size: 14px; }
+    .booking-info > p:not(.eyebrow) { max-width: 420px; color: var(--muted); font-size: 16.5px; }
     .booking-steps { display: grid; gap: 17px; margin: 28px 0 0; padding: 0; list-style: none; counter-reset: step; }
     .booking-steps li { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; }
-    .booking-steps li::before { counter-increment: step; content: '0' counter(step); color: var(--accent); font-size: 12px; font-weight: 700; }
-    .booking-steps strong { display: block; font-size: 13px; }
-    .booking-steps span { color: var(--muted); font-size: 12px; }
+    .booking-steps li::before { counter-increment: step; content: '0' counter(step); color: var(--accent); font-size: 14px; font-weight: 700; }
+    .booking-steps strong { display: block; font-size: 16px; font-weight: 600; }
+    .booking-steps span { color: var(--muted); font-size: 15px; }
     .booking-form { padding: clamp(22px, 4vw, 38px); border: 1px solid var(--line); border-radius: 9px; background: var(--surface); box-shadow: 0 8px 30px rgba(29,48,34,.04); }
-    .booking-form h3 { margin-bottom: 5px; font: 600 26px var(--serif); }
-    .form-intro { margin-bottom: 24px; color: var(--muted); font-size: 12px; }
+    .booking-form h3 { margin-bottom: 5px; font: 600 30px/1.1 var(--serif); }
+    .form-intro { margin-bottom: 24px; color: var(--muted); font-size: 15px; }
     .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 17px; }
     .field { display: grid; gap: 6px; }
     .field-full { grid-column: 1 / -1; }
-    .field label { font-size: 12px; font-weight: 700; }
-    .field input, .field select { width: 100%; min-height: 47px; padding: 10px 12px; border: 1px solid #cfd5cc; border-radius: 5px; background: white; color: var(--ink); }
+    .field label { font-size: 14px; font-weight: 600; }
+    .field input, .field select { width: 100%; min-height: 47px; padding: 10px 12px; border: 1px solid #cfd5cc; border-radius: 5px; background: white; color: var(--ink); font-size: 16px; }
     .field input::placeholder { color: #8a928b; }
     .field input:focus, .field select:focus { outline: 2px solid var(--brand); outline-offset: 1px; }
     .booking-form button { width: 100%; margin-top: 21px; cursor: pointer; }
-    .privacy-note { margin: 11px 0 0; color: var(--muted); font-size: 11px; text-align: center; }
+    .privacy-note { margin: 11px 0 0; color: var(--muted); font-size: 13.5px; text-align: center; }
 
     /* Products */
     .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -144,41 +154,43 @@
     .product-card img { width: 100%; aspect-ratio: 1.25 / 1; object-fit: cover; background: var(--surface-soft); }
     .product-content { padding: 17px; }
     .product-title { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-    .product-title h3 { margin: 0; font: 600 19px var(--serif); }
-    .product-price { flex: none; color: var(--brand); font-size: 13px; font-weight: 700; }
-    .product-content p { min-height: 40px; margin: 8px 0 13px; color: var(--muted); font-size: 12px; }
-    .product-content a { color: var(--brand); font-size: 12px; font-weight: 700; text-decoration: none; }
+    .product-title h3 { margin: 0; font: 600 24px/1.15 var(--serif); }
+    .product-price { flex: none; color: var(--brand); font-size: 15px; font-weight: 600; }
+    .product-content p { min-height: 48px; margin: 8px 0 13px; color: var(--muted); font-size: 15px; }
+    .product-content a { color: var(--brand); font-size: 15px; font-weight: 600; text-decoration: none; }
     .product-content a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    .product-note { margin: 17px 0 0; color: var(--muted); font-size: 12px; }
+    .product-note { margin: 17px 0 0; color: var(--muted); font-size: 14px; }
 
     /* About and footer */
     .about { background: var(--surface); }
     .about-grid { display: grid; grid-template-columns: .95fr 1.05fr; align-items: center; gap: clamp(38px, 8vw, 96px); }
     .about-photo img { width: 100%; aspect-ratio: 1 / 1.05; object-fit: cover; border-radius: 9px; }
-    .about-copy p:not(.eyebrow) { max-width: 500px; color: var(--muted); font-size: 14px; }
+    .about-copy p:not(.eyebrow) { max-width: 520px; color: var(--muted); font-size: 17px; }
     .about-copy strong { color: var(--ink); }
-    .about-link { display: inline-flex; margin-top: 7px; color: var(--brand); font-size: 13px; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .about-link { display: inline-flex; margin-top: 7px; color: var(--brand); font-size: 15px; font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 4px; }
     .closing { padding: 55px 0; background: #e8eee6; text-align: center; }
-    .closing h2 { max-width: 710px; margin: 0 auto 13px; font-size: clamp(34px, 4.5vw, 50px); }
-    .closing p:not(.eyebrow) { margin: 0 auto 22px; color: var(--muted); font-size: 14px; }
+    .closing h2 { max-width: 710px; margin: 0 auto 13px; font-size: clamp(38px, 5.5vw, 56px); }
+    .closing p:not(.eyebrow) { margin: 0 auto 22px; color: var(--muted); font-size: 17px; }
     .footer { padding: 52px 0 18px; background: #202a24; color: white; }
     .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 38px; padding-bottom: 38px; }
-    .footer-brand { margin-bottom: 9px; font: 600 24px var(--serif); }
-    .footer-grid p, .footer-grid a { color: #d0d7cf; font-size: 12px; }
+    .footer-brand { margin-bottom: 9px; font: 700 30px var(--serif); }
+    .footer-grid p, .footer-grid a { color: #d0d7cf; font-size: 15px; }
     .footer-grid p { max-width: 330px; }
-    .footer-grid h3 { margin-bottom: 12px; color: #d4a08b; font: 700 11px var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+    .footer-grid h3 { margin-bottom: 12px; color: #d4a08b; font: 700 12.5px var(--sans); letter-spacing: .08em; text-transform: uppercase; }
     .footer-grid ul { display: grid; gap: 7px; margin: 0; padding: 0; list-style: none; }
     .footer-grid a { text-decoration: none; }
     .footer-grid a:hover { color: white; text-decoration: underline; }
-    .copyright { display: flex; justify-content: space-between; gap: 15px; padding-top: 16px; border-top: 1px solid #ffffff25; color: #b9c2b9; font-size: 11px; }
+    .copyright { display: flex; justify-content: space-between; gap: 15px; padding-top: 16px; border-top: 1px solid #ffffff25; color: #b9c2b9; font-size: 13px; }
     .whatsapp-float { position: fixed; z-index: 25; right: 20px; bottom: 20px; width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%; background: #25d366; color: #123722; box-shadow: 0 5px 18px #0003; font-size: 24px; text-decoration: none; }
     .whatsapp-float:hover { transform: translateY(-2px); }
 
     @media (max-width: 900px) {
       .main-nav { gap: 15px; }
-      .main-nav a { font-size: 12px; }
+      .main-nav a { font-size: 14px; }
       .hero-grid { gap: 38px; }
       .service-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-card, .service-card.wide { grid-column: auto; }
+      .service-card.wide:last-child { grid-column: 1 / -1; }
       .booking-layout { grid-template-columns: .75fr 1.25fr; gap: 35px; }
     }
     @media (max-width: 700px) {
@@ -188,10 +200,10 @@
       .menu-toggle { display: grid; place-items: center; }
       .main-nav { position: absolute; top: 100%; right: 0; left: 0; display: none; padding: 8px var(--gutter) 18px; border-bottom: 1px solid var(--line); background: var(--bg); }
       .main-nav.is-open { display: grid; gap: 0; }
-      .main-nav a { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+      .main-nav a { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
       .hero { padding-top: 40px; }
       .hero-grid { grid-template-columns: 1fr; gap: 30px; }
-      .hero-copy > p:not(.eyebrow) { font-size: 15px; }
+      .hero-copy > p:not(.eyebrow) { font-size: 17px; }
       .hero-photo { max-width: 560px; }
       .photo-badge { right: 10px; bottom: 12px; }
       .benefit-row { grid-template-columns: 1fr; padding-block: 4px; }
@@ -200,15 +212,14 @@
       .booking-layout { grid-template-columns: 1fr; }
       .booking-info { position: static; }
       .product-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-grid, .callout-row { grid-template-columns: 1fr; }
       .about-grid { grid-template-columns: 1fr; }
       .about-photo { max-width: 540px; }
       .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
       .footer-grid > div:first-child { grid-column: 1 / -1; }
     }
     @media (max-width: 440px) {
-      .service-grid { grid-template-columns: 1fr; }
-      .service-card { min-height: 0; }
-      .service-number { margin-bottom: 12px; }
+      .product-title h3 { font-size: 21px; }
       .service-extra { grid-template-columns: 1fr; }
       .form-grid { grid-template-columns: 1fr; }
       .field-full { grid-column: auto; }
@@ -257,16 +268,20 @@
       <div class="benefit"><span class="benefit-icon" aria-hidden="true">✂</span><span><strong>Care for your style</strong><span>Grooming for men and women</span></span></div>
     </div></section>
     <section class="section services" id="services"><div class="container">
-      <div class="section-head"><p class="eyebrow">Our services</p><h2>Find the service that suits you.</h2><p>Choose an option to ask a question or get started. We’ll confirm the details and availability with you.</p></div>
+      <div class="section-head"><p class="eyebrow">Our services</p><h2>Hair care and grooming, all in one place.</h2><p>From a fresh cut to colour, scalp care and locs, choose a service to book or ask a question. We’ll confirm the details and availability with you.</p></div>
       <div class="service-grid">
-        <article class="service-card"><span class="service-number">01 · CUTS & GROOMING</span><h3>Haircuts</h3><p>Classic cuts, fades and modern styles at your location.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to book a haircut." href="#">Ask about a haircut →</a></article>
-        <article class="service-card"><span class="service-number">02 · CUTS & GROOMING</span><h3>Professional shaving</h3><p>A clean, comfortable shave with professional tools.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to book a professional shave." href="#">Ask about shaving →</a></article>
-        <article class="service-card"><span class="service-number">03 · COLOUR</span><h3>Hair colour</h3><p>Hair dye and tinting, from a bold change to a softer refresh.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to ask about hair dye or tinting." href="#">Ask about colour →</a></article>
-        <article class="service-card"><span class="service-number">04 · HAIR & SCALP</span><h3>Hair and scalp care</h3><p>Relaxing washes, scalp treatments and discreet lice care.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to ask about hair and scalp care." href="#">Ask about hair care →</a></article>
-        <article class="service-card"><span class="service-number">05 · LOCS</span><h3>Locs</h3><p>Start your loc journey or book maintenance and relocking.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to ask about locking or relocking." href="#">Ask about locs →</a></article>
-        <article class="service-card"><span class="service-number">06 · ON REQUEST</span><h3>Styling and pedicure</h3><p>Additional stylists can be arranged when requested in advance.</p><a data-wa="Hello Et Et Mobile Salon! I'd like to ask about hair styling or pedicure." href="#">Ask about availability →</a></article>
+        <article class="service-card"><h3>Cuts &amp; Grooming</h3><ul class="service-list"><li>Haircuts<small>Classic cuts, fades and modern styles</small></li><li>Professional shaving<small>A clean, comfortable shave with professional tools</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I&#39;d like to book a haircut or shave." href="#">Book now</a></article>
+        <article class="service-card"><h3>Coloring</h3><ul class="service-list"><li>Hair dye<small>Full colour for a bold new look</small></li><li>Hair tinting<small>Softer tones and a refreshed shade</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I&#39;d like to ask about hair dye or tinting." href="#">Inquire now</a></article>
+        <article class="service-card"><h3>Hair &amp; Scalp Care</h3><ul class="service-list"><li>Relaxing hair washes<small>A soothing, deep-clean wash</small></li><li>Specialized scalp treatments<small>Targeted care for a healthy scalp</small></li><li>Lice treatments<small>Discreet, thorough and gentle</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I&#39;d like to ask about hair and scalp care." href="#">Inquire now</a></article>
+        <article class="service-card wide"><h3>Locs</h3><ul class="service-list"><li>Hair locking<small>Start your loc journey the right way</small></li><li>Relocking<small>Neat maintenance to keep locs tidy and strong</small></li></ul><a class="button button-outline" data-wa="Hello Et Et Mobile Salon! I&#39;d like to book a locs appointment (locking or relocking)." href="#">Book now</a></article>
+        <article class="service-card wide"><h3>Retail</h3><ul class="service-list"><li>Curated product recommendations<small>Advice matched to your hair and skin</small></li><li>In-shop sales<small>Quality hair care products available to buy</small></li></ul><a class="button button-outline" href="#products">Shop products</a></article>
+      </div>
+      <div class="callout-row">
+        <div class="callout"><span class="badge">Home services available</span><h3>We come to you</h3><p>Mobile and at-home appointments are available. Stay comfortable while we bring the salon to your door.</p></div>
+        <div class="callout"><span class="badge">On request</span><h3>Specialist stylists</h3><p>Professional hair styling (hair making) and pedicure stylists can be arranged upon request. Just ask when you book.</p></div>
       </div>
       <div class="service-extra"><div><strong>Not sure which service to choose?</strong><p>Message us and tell us what you’re looking for. We’ll help you work out the next step.</p></div><div><strong>Need a particular time or location?</strong><p>Share your area and preferred date when you book so we can confirm availability.</p></div></div>
+      <div class="services-cta"><h3>Ready for your appointment?</h3><p>Tell us what you need and we’ll confirm a time and place that works for you.</p><a class="button" href="#book">Book now <span aria-hidden="true">→</span></a></div>
     </div></section>
     <section class="section booking" id="book"><div class="container booking-layout">
       <div class="booking-info"><p class="eyebrow">Appointment request</p><h2>Let’s get your visit started.</h2><p>Send your details securely through WhatsApp. Your appointment is confirmed once we reply and agree on a time.</p><ol class="booking-steps"><li><span><strong>Tell us what you need</strong><span>Choose a service or let us know you’re unsure.</span></span></li><li><span><strong>Share your preferred date and area</strong><span>We’re mobile around Ibadan and nearby areas.</span></span></li><li><span><strong>We’ll confirm together</strong><span>We’ll reply on WhatsApp to discuss a time.</span></span></li></ol></div>
