@@ -169,6 +169,126 @@
     .wa-float { position: fixed; z-index: 25; right: 18px; bottom: 18px; width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%; background: #25d366; color: #0c3320; box-shadow: 0 2px 10px rgba(0,0,0,.22); }
     .wa-float svg { width: 28px; height: 28px; fill: currentColor; }
 
+    /* Gloss layer: glossy surfaces, pearlescent backgrounds, liquid edges */
+    .site-header { background: linear-gradient(180deg, #fcfaf6 0%, var(--paper) 100%); box-shadow: inset 0 -1px 0 rgba(255,255,255,.8); }
+
+    /* Glossy buttons: split-tone body, top gloss, rim light, shine sweep on hover */
+    .button { position: relative; overflow: hidden; isolation: isolate; border-radius: 5px; border-color: #1a3022;
+      background: linear-gradient(180deg, #437057 0%, #315643 46%, #23422f 54%, #2b4a37 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.4), inset 0 -1px 0 rgba(0,0,0,.28), 0 1px 1px rgba(0,0,0,.18), 0 10px 16px -10px rgba(31,56,41,.75);
+      text-shadow: 0 1px 0 rgba(0,0,0,.28); transition: transform .18s ease, box-shadow .25s ease, color .2s ease; }
+    .button::before { content: ''; position: absolute; z-index: -1; inset: 1px 1px 50% 1px; border-radius: 4px 4px 60% 60% / 4px 4px 12px 12px;
+      background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.07)); pointer-events: none; }
+    .button::after { content: ''; position: absolute; z-index: -1; top: -10%; bottom: -10%; left: 0; width: 42%;
+      background: linear-gradient(100deg, transparent 0%, rgba(255,255,255,.42) 50%, transparent 100%);
+      transform: translateX(-140%) skewX(-20deg); transition: transform .9s cubic-bezier(.2,.7,.2,1); pointer-events: none; }
+    .button:hover { background: linear-gradient(180deg, #4a7a5f 0%, #356049 46%, #264837 54%, #2f5240 100%); transform: translateY(-1px);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -1px 0 rgba(0,0,0,.3), 0 1px 1px rgba(0,0,0,.18), 0 14px 20px -12px rgba(31,56,41,.8); }
+    .button:hover::after { transform: translateX(330%) skewX(-20deg); }
+    .button:active { transform: translateY(0); box-shadow: inset 0 2px 4px rgba(0,0,0,.3), 0 4px 8px -6px rgba(31,56,41,.6); }
+    .button-outline { color: var(--green); border-color: #aeb9aa; text-shadow: 0 1px 0 rgba(255,255,255,.8);
+      background: linear-gradient(180deg, #ffffff 0%, #f3f1e9 48%, #e7e5d9 52%, #f0eee4 100%);
+      box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(43,74,55,.12), 0 8px 14px -10px rgba(31,56,41,.45); }
+    .button-outline::before { background: linear-gradient(180deg, rgba(255,255,255,.95), rgba(255,255,255,.25)); }
+    .button-outline::after { background: linear-gradient(100deg, transparent, rgba(255,255,255,.9), transparent); }
+    .button-outline:hover { color: #fff; border-color: #1a3022; text-shadow: 0 1px 0 rgba(0,0,0,.28);
+      background: linear-gradient(180deg, #4a7a5f 0%, #356049 46%, #264837 54%, #2f5240 100%); }
+    .button-outline:hover::before { background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.07)); }
+    .button-outline:hover::after { background: linear-gradient(100deg, transparent, rgba(255,255,255,.42), transparent); }
+
+    /* Liquid edges: slow-moving glossy waves between sections */
+    .liquid { position: absolute; left: 0; right: 0; height: clamp(34px, 6vw, 78px); overflow: hidden; pointer-events: none; z-index: 1; }
+    .liquid-bottom { bottom: -1px; }
+    .liquid-top { top: -1px; }
+    .liquid svg { display: block; width: 200%; height: 100%; animation: drift 60s linear infinite; will-change: transform; }
+    .liquid-top svg { animation-duration: 75s; animation-direction: reverse; }
+    @keyframes drift { to { transform: translateX(-50%); } }
+
+    /* Hero: pearlescent backdrop, pearl-toned accent line, silky specular on the hair */
+    .hero { border-bottom: 0; padding-bottom: clamp(88px, 10vw, 128px);
+      background:
+        radial-gradient(60% 80% at 88% 0%, rgba(255,255,255,.8) 0%, rgba(255,255,255,0) 62%),
+        radial-gradient(55% 70% at 0% 100%, rgba(217,173,148,.24) 0%, rgba(217,173,148,0) 66%),
+        radial-gradient(50% 60% at 58% 112%, rgba(150,190,165,.28) 0%, rgba(150,190,165,0) 70%),
+        linear-gradient(160deg, #f4f0e6 0%, #ece7da 58%, #e4e9de 100%); }
+    @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+      .hero h1 .accent { background: linear-gradient(100deg, #8f4a33 0%, #c58a73 40%, #a85d43 62%, #8a4630 100%);
+        -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
+    }
+
+    /* Services: pearl sheen across a row on hover, glassy note cards */
+    .menu-row { position: relative; isolation: isolate; }
+    .menu-row::before { content: ''; position: absolute; z-index: -1; inset: 0 -18px; pointer-events: none; opacity: 0; transform: translateX(-24%);
+      background: linear-gradient(100deg, rgba(255,255,255,0) 14%, rgba(255,255,255,.7) 46%, rgba(226,235,226,.45) 58%, rgba(236,217,208,.3) 70%, rgba(255,255,255,0) 86%);
+      transition: opacity .5s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
+    .menu-row:hover::before { opacity: 1; transform: none; }
+    .note { position: relative; overflow: hidden; padding: 22px 24px 24px; border: 1px solid rgba(43,74,55,.14); border-top: 2px solid var(--green); border-radius: 6px;
+      background: linear-gradient(160deg, rgba(255,255,255,.9) 0%, rgba(238,243,236,.75) 55%, rgba(236,225,218,.65) 100%);
+      box-shadow: inset 0 1px 0 #fff, 0 16px 24px -20px rgba(31,56,41,.55); }
+    .note::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 46%; pointer-events: none;
+      background: linear-gradient(180deg, rgba(255,255,255,.6), rgba(255,255,255,0)); }
+    .note > * { position: relative; }
+
+    /* Booking: pearl backdrop and a polished form panel */
+    .booking { background:
+        radial-gradient(60% 70% at 100% 0%, rgba(255,255,255,.7) 0%, rgba(255,255,255,0) 65%),
+        radial-gradient(50% 60% at 0% 100%, rgba(150,190,165,.2) 0%, rgba(150,190,165,0) 70%),
+        linear-gradient(165deg, #f1ede3 0%, #e9e6da 100%); }
+    .booking-form { border-radius: 8px; border-color: rgba(43,74,55,.16);
+      background: linear-gradient(165deg, #ffffff 0%, #f8f6f0 55%, #f0ede3 100%);
+      box-shadow: inset 0 1px 0 #fff, 0 28px 40px -30px rgba(31,56,41,.55); }
+    .field input, .field select { box-shadow: inset 0 1px 2px rgba(31,56,41,.12); }
+    .field input:focus, .field select:focus { box-shadow: inset 0 1px 2px rgba(31,56,41,.12), 0 0 0 3px rgba(43,74,55,.12); }
+
+    /* Products: a cosmetics-ad stage with polished frames and floor reflections */
+    .products { position: relative; isolation: isolate; overflow: hidden; padding-block: clamp(104px, 12vw, 164px); color: #f1efe8;
+      background:
+        radial-gradient(90% 70% at 85% 0%, rgba(223,232,223,.2) 0%, rgba(223,232,223,0) 60%),
+        radial-gradient(70% 60% at 5% 100%, rgba(217,173,148,.16) 0%, rgba(217,173,148,0) 65%),
+        linear-gradient(172deg, #2e5140 0%, #213c2c 52%, #182b20 100%); }
+    .products::before { content: ''; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+      background:
+        linear-gradient(104deg, transparent 30%, rgba(255,255,255,.06) 38%, rgba(255,255,255,.015) 44%, transparent 52%),
+        linear-gradient(104deg, transparent 62%, rgba(255,255,255,.05) 68%, transparent 76%); }
+    .products .container { position: relative; z-index: 2; }
+    .products h2, .products h3 { color: #f6f3ec; }
+    .products .lead, .products .product-note, .products .product p { color: rgba(241,239,232,.74); }
+    .products .product-price { color: #e3bfa8; }
+    .products .text-link { color: #ecd3c3; }
+    .products .text-link:hover { color: #fff; }
+    .shot { position: relative; isolation: isolate; overflow: hidden; margin-bottom: 30px; border-radius: 6px;
+      background: linear-gradient(160deg, #3a6249, #1a2e22);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.14), 0 26px 30px -22px rgba(0,0,0,.75);
+      -webkit-box-reflect: below 2px linear-gradient(transparent 88%, rgba(255,255,255,.2)); }
+    .shot img { position: relative; z-index: 0; border-radius: 0; background: none; }
+    .shot::before { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background:
+        linear-gradient(118deg, rgba(255,255,255,.34) 0%, rgba(255,255,255,.1) 24%, rgba(255,255,255,0) 40%),
+        linear-gradient(0deg, rgba(10,22,15,.38) 0%, rgba(10,22,15,0) 40%); }
+    .shot::after { content: ''; position: absolute; z-index: 2; top: -10%; bottom: -10%; left: 0; width: 36%; pointer-events: none;
+      background: linear-gradient(100deg, transparent, rgba(255,255,255,.3), transparent);
+      transform: translateX(-160%) skewX(-18deg); transition: transform 1s cubic-bezier(.2,.7,.2,1); }
+    .product:hover .shot::after { transform: translateX(380%) skewX(-18deg); }
+    .product-title { margin-top: 0; }
+
+    /* About, closing, footer, floating button */
+    .about { background:
+        radial-gradient(60% 70% at 100% 100%, rgba(255,255,255,.6) 0%, rgba(255,255,255,0) 65%),
+        radial-gradient(50% 60% at 0% 100%, rgba(217,173,148,.16) 0%, rgba(217,173,148,0) 70%),
+        var(--paper-deep); }
+    .closing { background:
+        radial-gradient(45% 90% at 12% 50%, rgba(150,190,165,.2) 0%, rgba(150,190,165,0) 70%),
+        radial-gradient(45% 90% at 88% 50%, rgba(217,173,148,.2) 0%, rgba(217,173,148,0) 70%),
+        linear-gradient(180deg, #f6f3ec 0%, #f0ece2 100%); }
+    .footer { background: linear-gradient(180deg, #243a2c 0%, #18261d 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.12); }
+    .wa-float { background: radial-gradient(circle at 32% 26%, #86f2b0 0%, #25d366 46%, #1a9f4f 100%);
+      box-shadow: inset 0 1px 1px rgba(255,255,255,.6), 0 8px 14px -6px rgba(0,0,0,.4); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .liquid svg { animation: none; }
+      .button::after, .shot::after, .menu-row::before { transition: none; }
+    }
+
     @media (max-width: 900px) {
       .hero { flex-direction: column; align-items: stretch; min-height: 0; padding: 0 0 48px; }
       .hero-art { order: -1; position: relative; top: auto; right: auto; bottom: auto; width: 100%; height: 300px; margin: 0 0 -28px;
@@ -236,6 +356,7 @@
         </div>
       </div>
       <div class="hero-art" id="hero-art" aria-hidden="true"><canvas id="hair-canvas"></canvas></div>
+      <div class="liquid liquid-bottom" aria-hidden="true"><svg viewBox="0 0 2880 80" preserveAspectRatio="none"><path fill="#f6f3ec" d="M0,40 C240,76 480,4 720,40 C960,76 1200,4 1440,40 C1680,76 1920,4 2160,40 C2400,76 2640,4 2880,40 V80 H0 Z"/><path fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="2" d="M0,40 C240,76 480,4 720,40 C960,76 1200,4 1440,40 C1680,76 1920,4 2160,40 C2400,76 2640,4 2880,40"/></svg></div>
     </section>
 
     <div class="container"><ul class="facts"><li>Home, office or event</li><li>Times agreed on WhatsApp</li><li>Men and women welcome</li></ul></div>
@@ -267,16 +388,16 @@
       </div><button class="button" type="submit">Continue to WhatsApp</button><p class="privacy-note">No booking is confirmed until we reply.</p></form>
     </div></section>
 
-    <section class="section defer" id="products"><div class="container">
+    <section class="section products defer" id="products"><div class="liquid liquid-top" aria-hidden="true"><svg viewBox="0 0 2880 80" preserveAspectRatio="none"><path fill="#f6f3ec" d="M0,0 H2880 V44 C2640,80 2400,8 2160,44 C1920,80 1680,8 1440,44 C1200,80 960,8 720,44 C480,80 240,8 0,44 Z"/><path fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2" d="M0,44 C240,8 480,80 720,44 C960,8 1200,80 1440,44 C1680,8 1920,80 2160,44 C2400,8 2640,80 2880,44"/></svg></div><div class="liquid liquid-bottom" aria-hidden="true"><svg viewBox="0 0 2880 80" preserveAspectRatio="none"><path fill="#efebe1" d="M0,80 H2880 V36 C2640,0 2400,72 2160,36 C1920,0 1680,72 1440,36 C1200,0 960,72 720,36 C480,0 240,72 0,36 Z"/><path fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2" d="M0,36 C240,72 480,0 720,36 C960,72 1200,0 1440,36 C1680,72 1920,0 2160,36 C2400,72 2640,0 2880,36"/></svg></div><div class="container">
       <h2>Products</h2>
       <p class="lead">What we use and sell. Message us to check what is in stock.</p>
       <div class="product-grid">
-        <article class="product"><img src="https://images.pexels.com/photos/39281916/pexels-photo-39281916.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/39281916/pexels-photo-39281916.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/39281916/pexels-photo-39281916.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Bottles of beard oil" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>Beard Oil</h3><span class="product-price">₦4,500</span></div><p>Softens and conditions, with a clean everyday scent.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Beard Oil (₦4,500)." href="#">Ask to order</a></article>
-        <article class="product"><img src="https://images.pexels.com/photos/38821137/pexels-photo-38821137.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/38821137/pexels-photo-38821137.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/38821137/pexels-photo-38821137.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Tin of hair pomade" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>Hair Pomade</h3><span class="product-price">₦5,000</span></div><p>Strong hold with a matte finish for everyday styles.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Hair Pomade (₦5,000)." href="#">Ask to order</a></article>
-        <article class="product"><img src="https://images.pexels.com/photos/40758734/pexels-photo-40758734.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/40758734/pexels-photo-40758734.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/40758734/pexels-photo-40758734.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Face wash bottle" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>Face Wash</h3><span class="product-price">₦3,800</span></div><p>A daily deep-clean wash for all skin types.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Face Wash (₦3,800)." href="#">Ask to order</a></article>
-        <article class="product"><img src="https://images.pexels.com/photos/39524227/pexels-photo-39524227.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/39524227/pexels-photo-39524227.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/39524227/pexels-photo-39524227.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Jars of moisturiser" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>Moisturiser</h3><span class="product-price">₦4,200</span></div><p>Light hydration that leaves skin feeling fresh.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Moisturiser (₦4,200)." href="#">Ask to order</a></article>
-        <article class="product"><img src="https://images.pexels.com/photos/13472061/pexels-photo-13472061.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/13472061/pexels-photo-13472061.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/13472061/pexels-photo-13472061.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="After-shave balm" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>After-Shave Balm</h3><span class="product-price">₦4,000</span></div><p>Soothes the skin after a close shave or fresh fade.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the After-Shave Balm (₦4,000)." href="#">Ask to order</a></article>
-        <article class="product"><img src="https://images.pexels.com/photos/7447145/pexels-photo-7447145.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/7447145/pexels-photo-7447145.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/7447145/pexels-photo-7447145.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Beard care kit" width="500" height="400" loading="lazy" decoding="async" /><div class="product-title"><h3>Beard Care Kit</h3><span class="product-price">₦9,500</span></div><p>Oil, balm and comb together in one set.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Beard Care Kit (₦9,500)." href="#">Ask to order</a></article>
+        <article class="product"><div class="shot"><img src="https://images.pexels.com/photos/39281916/pexels-photo-39281916.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/39281916/pexels-photo-39281916.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/39281916/pexels-photo-39281916.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Bottles of beard oil" width="500" height="400" loading="lazy" decoding="async" /></div><div class="product-title"><h3>Beard Oil</h3><span class="product-price">₦4,500</span></div><p>Softens and conditions, with a clean everyday scent.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Beard Oil (₦4,500)." href="#">Ask to order</a></article>
+        <article class="product"><div class="shot"><img src="https://images.pexels.com/photos/38821137/pexels-photo-38821137.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/38821137/pexels-photo-38821137.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/38821137/pexels-photo-38821137.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Tin of hair pomade" width="500" height="400" loading="lazy" decoding="async" /></div><div class="product-title"><h3>Hair Pomade</h3><span class="product-price">₦5,000</span></div><p>Strong hold with a matte finish for everyday styles.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Hair Pomade (₦5,000)." href="#">Ask to order</a></article>
+        <article class="product"><div class="shot"><img src="https://images.pexels.com/photos/40758734/pexels-photo-40758734.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/40758734/pexels-photo-40758734.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/40758734/pexels-photo-40758734.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Face wash bottle" width="500" height="400" loading="lazy" decoding="async" /></div><div class="product-title"><h3>Face Wash</h3><span class="product-price">₦3,800</span></div><p>A daily deep-clean wash for all skin types.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Face Wash (₦3,800)." href="#">Ask to order</a></article>
+        <article class="product"><div class="shot"><img src="https://images.pexels.com/photos/39524227/pexels-photo-39524227.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/39524227/pexels-photo-39524227.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/39524227/pexels-photo-39524227.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Jars of moisturiser" width="500" height="400" loading="lazy" decoding="async" /></div><div class="product-title"><h3>Moisturiser</h3><span class="product-price">₦4,200</span></div><p>Light hydration that leaves skin feeling fresh.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Moisturiser (₦4,200)." href="#">Ask to order</a></article>
+        <article class="product"><div class="shot"><img src="https://images.pexels.com/photos/13472061/pexels-photo-13472061.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/13472061/pexels-photo-13472061.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/13472061/pexels-photo-13472061.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="After-shave balm" width="500" height="400" loading="lazy" decoding="async" /></div><div class="product-title"><h3>After-Shave Balm</h3><span class="product-price">₦4,000</span></div><p>Soothes the skin after a close shave or fresh fade.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the After-Shave Balm (₦4,000)." href="#">Ask to order</a></article>
+        <article class="product"><div class="shot"><img src="https://images.pexels.com/photos/7447145/pexels-photo-7447145.jpeg?auto=compress&cs=tinysrgb&h=400&w=500" srcset="https://images.pexels.com/photos/7447145/pexels-photo-7447145.jpeg?auto=compress&cs=tinysrgb&h=400&w=500 500w, https://images.pexels.com/photos/7447145/pexels-photo-7447145.jpeg?auto=compress&cs=tinysrgb&h=640&w=800 800w" sizes="(max-width: 900px) 50vw, 360px" alt="Beard care kit" width="500" height="400" loading="lazy" decoding="async" /></div><div class="product-title"><h3>Beard Care Kit</h3><span class="product-price">₦9,500</span></div><p>Oil, balm and comb together in one set.</p><a class="text-link" data-wa="Hello Et Et Mobile Salon! I'd like to order the Beard Care Kit (₦9,500)." href="#">Ask to order</a></article>
       </div>
       <p class="product-note">Prices are in Nigerian naira.</p>
     </div></section>
@@ -479,6 +600,12 @@
           ribbon(jlock);
           ctx.fillStyle = 'rgba(255,252,244,' + (0.5 * L.z).toFixed(3) + ')';
           ctx.fill();
+
+          /* specular streak: the thin bright line that makes hair look polished */
+          offsetLine(L, hwBase, uc, null, time, unit, jlock, px, py);
+          ctx.strokeStyle = 'rgba(255,255,255,' + (0.8 * L.z).toFixed(3) + ')';
+          ctx.lineWidth = 0.8 + 1.3 * L.z;
+          trace(px, py, jlock); ctx.stroke();
 
           /* fine strands */
           for (var si = 0; si < L.strands.length; si++) {
