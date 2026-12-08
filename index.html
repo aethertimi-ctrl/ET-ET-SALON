@@ -89,6 +89,7 @@
     .hero-copy > p { max-width: 460px; color: var(--muted); font-size: 18px; }
     .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 28px; }
     .hero-actions .button { min-height: 52px; padding-inline: 26px; }
+    .hero-actions .btn-lead { min-height: 58px; padding-inline: 36px; }
     .hero-art { position: absolute; z-index: 0; top: 0; right: 0; bottom: 0; width: 58%; pointer-events: none;
       -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 38%); mask-image: linear-gradient(90deg, transparent 0, #000 38%); }
     .hero-art canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; animation: fadeIn 1.2s ease .1s forwards; }
@@ -118,7 +119,7 @@
     .services-cta { display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; margin-top: 56px; padding: 32px 0 0; border-top: 1px solid var(--line); }
     .services-cta h3 { margin: 0 0 4px; font-size: clamp(30px, 4vw, 40px); }
     .services-cta p { margin: 0; color: var(--muted); }
-    .services-cta .button { flex: none; min-height: 54px; padding-inline: 32px; font-size: 16px; }
+    .services-cta .button { flex: none; min-height: 56px; padding-inline: 34px; font-size: 16px; }
 
     /* Booking */
     .booking { background: var(--paper-deep); border-block: 1px solid var(--line); }
@@ -174,29 +175,36 @@
     /* Gloss layer: glossy surfaces, pearlescent backgrounds, liquid edges */
     .site-header { background: linear-gradient(180deg, #fcfaf6 0%, var(--paper) 100%); box-shadow: inset 0 -1px 0 rgba(255,255,255,.8); }
 
-    /* Glossy buttons: split-tone body, top gloss, rim light, shine sweep on hover */
-    .button { position: relative; overflow: hidden; isolation: isolate; border-radius: 5px; border-color: #1a3022;
-      background: linear-gradient(180deg, #437057 0%, #315643 46%, #23422f 54%, #2b4a37 100%);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,.4), inset 0 -1px 0 rgba(0,0,0,.28), 0 1px 1px rgba(0,0,0,.18), 0 10px 16px -10px rgba(31,56,41,.75);
-      text-shadow: 0 1px 0 rgba(0,0,0,.28); transition: transform .18s ease, box-shadow .25s ease, color .2s ease; }
-    .button::before { content: ''; position: absolute; z-index: -1; inset: 1px 1px 50% 1px; border-radius: 4px 4px 60% 60% / 4px 4px 12px 12px;
-      background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.07)); pointer-events: none; }
-    .button::after { content: ''; position: absolute; z-index: -1; top: -10%; bottom: -10%; left: 0; width: 42%;
-      background: linear-gradient(100deg, transparent 0%, rgba(255,255,255,.42) 50%, transparent 100%);
-      transform: translateX(-140%) skewX(-20deg); transition: transform .9s cubic-bezier(.2,.7,.2,1); pointer-events: none; }
-    .button:hover { background: linear-gradient(180deg, #4a7a5f 0%, #356049 46%, #264837 54%, #2f5240 100%); transform: translateY(-1px);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,.45), inset 0 -1px 0 rgba(0,0,0,.3), 0 1px 1px rgba(0,0,0,.18), 0 14px 20px -12px rgba(31,56,41,.8); }
-    .button:hover::after { transform: translateX(330%) skewX(-20deg); }
-    .button:active { transform: translateY(0); box-shadow: inset 0 2px 4px rgba(0,0,0,.3), 0 4px 8px -6px rgba(31,56,41,.6); }
-    .button-outline { color: var(--green); border-color: #aeb9aa; text-shadow: 0 1px 0 rgba(255,255,255,.8);
-      background: linear-gradient(180deg, #ffffff 0%, #f3f1e9 48%, #e7e5d9 52%, #f0eee4 100%);
-      box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(43,74,55,.12), 0 8px 14px -10px rgba(31,56,41,.45); }
-    .button-outline::before { background: linear-gradient(180deg, rgba(255,255,255,.95), rgba(255,255,255,.25)); }
-    .button-outline::after { background: linear-gradient(100deg, transparent, rgba(255,255,255,.9), transparent); }
-    .button-outline:hover { color: #fff; border-color: #1a3022; text-shadow: 0 1px 0 rgba(0,0,0,.28);
-      background: linear-gradient(180deg, #4a7a5f 0%, #356049 46%, #264837 54%, #2f5240 100%); }
-    .button-outline:hover::before { background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.07)); }
-    .button-outline:hover::after { background: linear-gradient(100deg, transparent, rgba(255,255,255,.42), transparent); }
+    /* Pill buttons: botanical green #244B43, pearl #F7F3EC, champagne #D5BFA6 */
+    :root { --botanical:#244B43; --pearl:#F7F3EC; --champagne:#D5BFA6; }
+    .button { position: relative; overflow: hidden; isolation: isolate; min-height: 48px; padding: 12px 26px; border-radius: 999px; border: 1px solid #183530; color: var(--pearl);
+      background: linear-gradient(180deg, #3b6a60 0%, #2d5a50 45%, #244B43 55%, #1f423b 100%);
+      box-shadow: inset 0 1px 0 rgba(247,243,236,.45), inset 0 -2px 3px rgba(0,0,0,.22), 0 1px 2px rgba(24,53,48,.3), 0 10px 18px -10px rgba(36,75,67,.7);
+      text-shadow: 0 1px 0 rgba(0,0,0,.25); letter-spacing: .01em; white-space: nowrap;
+      transition: transform .22s ease, box-shadow .25s ease, background .25s ease, color .2s ease, border-color .2s ease; }
+    .button::before { content: ''; position: absolute; z-index: -1; inset: 2px 8% 52% 8%; border-radius: 999px;
+      background: linear-gradient(180deg, rgba(255,255,255,.34), rgba(255,255,255,.04)); pointer-events: none; }
+    .button::after { content: ''; position: absolute; z-index: -1; top: -20%; bottom: -20%; left: 0; width: 38%;
+      background: linear-gradient(100deg, transparent 0%, rgba(247,243,236,.5) 50%, transparent 100%);
+      transform: translateX(-160%) skewX(-20deg); transition: transform .9s cubic-bezier(.2,.7,.2,1); pointer-events: none; }
+    .button:hover { transform: translateY(-2px); background: linear-gradient(180deg, #437a6d 0%, #326357 45%, #28524a 55%, #234a42 100%);
+      box-shadow: inset 0 1px 0 rgba(247,243,236,.5), inset 0 -2px 3px rgba(0,0,0,.22), 0 2px 3px rgba(24,53,48,.3), 0 16px 24px -12px rgba(36,75,67,.75); }
+    .button:hover::after { transform: translateX(340%) skewX(-20deg); }
+    .button:active { transform: translateY(0); box-shadow: inset 0 2px 5px rgba(0,0,0,.3), 0 4px 8px -6px rgba(36,75,67,.6); }
+    /* Lead CTA: Book Appointment, the most prominent button */
+    .btn-lead { min-height: 56px; padding: 14px 34px; font-size: 16px; border-color: var(--champagne);
+      box-shadow: 0 0 0 3px rgba(213,191,166,.45), inset 0 1px 0 rgba(247,243,236,.5), inset 0 -2px 3px rgba(0,0,0,.22), 0 2px 3px rgba(24,53,48,.3), 0 14px 24px -10px rgba(36,75,67,.8); }
+    .btn-lead:hover { box-shadow: 0 0 0 4px rgba(213,191,166,.6), inset 0 1px 0 rgba(247,243,236,.55), inset 0 -2px 3px rgba(0,0,0,.22), 0 2px 3px rgba(24,53,48,.3), 0 20px 30px -12px rgba(36,75,67,.85); }
+    .header-cta.btn-lead { min-height: 46px; padding: 10px 24px; font-size: 15px; }
+    /* Secondary: understated pearl glass with champagne edge */
+    .button-outline { min-height: 44px; padding: 10px 22px; color: var(--botanical); border-color: var(--champagne); text-shadow: none; font-weight: 600;
+      background: linear-gradient(180deg, rgba(255,255,255,.85) 0%, rgba(247,243,236,.9) 55%, rgba(236,226,211,.9) 100%);
+      box-shadow: inset 0 1px 0 #fff, inset 0 -1px 2px rgba(213,191,166,.5), 0 6px 12px -9px rgba(36,75,67,.4); }
+    .button-outline::before { background: linear-gradient(180deg, rgba(255,255,255,.8), rgba(255,255,255,0)); }
+    .button-outline::after { background: linear-gradient(100deg, transparent, rgba(213,191,166,.55), transparent); }
+    .button-outline:hover { color: var(--botanical); border-color: #c4a98a; transform: translateY(-1px);
+      background: linear-gradient(180deg, #fff 0%, #f7f3ec 50%, #e9dcc7 100%);
+      box-shadow: inset 0 1px 0 #fff, inset 0 -1px 2px rgba(213,191,166,.6), 0 10px 16px -10px rgba(36,75,67,.5); }
 
     /* Liquid edges: slow-moving glossy waves between sections */
     .liquid { position: absolute; left: 0; right: 0; height: clamp(34px, 6vw, 78px); overflow: hidden; pointer-events: none; z-index: 1; }
@@ -346,11 +354,16 @@
     .field textarea:focus { outline: 2px solid var(--green); outline-offset: 1px; box-shadow: inset 0 1px 2px rgba(31,56,41,.12), 0 0 0 3px rgba(43,74,55,.12); }
     .field-wide { grid-column: 1 / -1; }
     .privacy-note { min-height: 1.5em; }
-    .booking-form button { min-height: 54px; }
+    .booking-form button { min-height: 56px; }
     .main-nav a[aria-current="location"] { color: var(--clay); }
     .button:focus-visible, .menu-toggle:focus-visible, .wa-float:focus-visible { outline: 3px solid var(--clay); outline-offset: 4px; }
     .menu-toggle { transition: background .2s ease, border-color .2s ease, transform .2s ease; }
-    .menu-toggle:hover { background: #fff; border-color: var(--green); transform: translateY(-1px); }
+    .menu-toggle:hover { background: #fff; border-color: var(--champagne); transform: translateY(-1px); }
+    .menu-toggle { border-radius: 999px; border-color: var(--champagne); color: var(--botanical); background: linear-gradient(180deg, #fff, #f7f3ec 60%, #ece2d3); box-shadow: inset 0 1px 0 #fff, 0 6px 12px -9px rgba(36,75,67,.5); }
+    .wa-float { box-shadow: inset 0 1px 1px rgba(255,255,255,.65), inset 0 -2px 3px rgba(0,0,0,.18), 0 0 0 2px rgba(247,243,236,.9), 0 10px 18px -8px rgba(0,0,0,.45); transition: transform .22s ease, box-shadow .25s ease; }
+    .wa-float:hover { transform: translateY(-2px); }
+    .button:focus-visible, .menu-toggle:focus-visible, .wa-float:focus-visible { outline-color: var(--champagne); }
+    @media (max-width: 520px) { .hero-actions .btn-lead { width: 100%; } .services-cta .button { width: 100%; } .button { padding-inline: 22px; } }
     .shot { overflow: hidden; border-radius: 5px; }
     .product img { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
     .product:hover img { transform: scale(1.035); }
@@ -377,7 +390,7 @@
       <nav class="main-nav" id="site-nav" aria-label="Main navigation">
         <a href="#services">Services</a><a href="#book">Book</a><a href="#products">Products</a><a href="#about">About</a>
       </nav>
-      <a class="button header-cta" href="#book">Book a visit</a>
+      <a class="button btn-lead header-cta" href="#book">Book Appointment</a>
       <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">☰</button>
     </div>
   </header>
@@ -388,7 +401,7 @@
         <div class="hero-copy">
           <h1><span class="line"><span style="--d:.25s">Grooming</span></span><span class="line"><span class="accent" style="--d:.45s">at your door.</span></span></h1>
           <p class="rise" style="--d:.8s">Haircuts, shaving, colour, scalp care and locs at your home, office or event in Ibadan. Message us, agree a time, and we come to you.</p>
-          <div class="hero-actions rise" style="--d:.95s"><a class="button" href="#book">Book on WhatsApp</a><a class="text-link" href="#services">See services</a></div>
+          <div class="hero-actions rise" style="--d:.95s"><a class="button btn-lead" href="#book">Book Appointment</a><a class="text-link" href="#services">See services</a></div>
         </div>
       </div>
       <div class="hero-art" id="hero-art" aria-hidden="true"><canvas id="hair-canvas"></canvas></div>
@@ -411,7 +424,7 @@
         <div class="note"><p class="label">Home services available</p><h3>We come to you</h3><p>Mobile and at-home appointments are available. Tell us your area when you book.</p></div>
         <div class="note"><p class="label">On request</p><h3>Specialist stylists</h3><p>Professional hair styling (hair making) and pedicure stylists can be arranged upon request. Mention it when you book.</p></div>
       </div>
-      <div class="services-cta"><div><h3>Ready to book?</h3><p>Tell us what you need and we’ll confirm a time and place.</p></div><a class="button" href="#book">Book now</a></div>
+      <div class="services-cta"><div><h3>Ready to book?</h3><p>Tell us what you need and we’ll confirm a time and place.</p></div><a class="button btn-lead" href="#book">Book Appointment</a></div>
     </div></section>
 
     <section class="section booking defer" id="book"><div class="container booking-layout">
