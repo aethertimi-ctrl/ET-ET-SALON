@@ -372,6 +372,10 @@
     .wa-float:hover { transform: translateY(-2px); }
     .button:focus-visible, .menu-toggle:focus-visible, .wa-float:focus-visible { outline-color: var(--champagne); }
     @media (max-width: 520px) { .hero-actions .btn-lead { width: 100%; } .services-cta .button { width: 100%; } .button { padding-inline: 22px; } }
+    /* Tap targets: at least 44px tall for links, without changing their look */
+    .text-link { display: inline-flex; align-items: center; min-height: 44px; }
+    .footer { padding-bottom: 84px; }
+    @media (max-width: 900px) { .footer-grid a { display: inline-flex; align-items: center; min-height: 44px; } }
     .shot { overflow: hidden; border-radius: 5px; }
     .product img { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
     .product:hover img { transform: scale(1.035); }
