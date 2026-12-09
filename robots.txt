@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aethertimi-ctrl.github.io/et-et-salon/sitemap.xml
